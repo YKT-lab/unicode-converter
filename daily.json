@@ -1,130 +1,5 @@
 {
   "current": {
-    "date": "2026-11-29",
-    "category": "music",
-    "codePoint": "1D140",
-    "character": "𝅀",
-    "font": "Noto Music",
-    "svg": {
-      "path": "M155 -4L251 336Q230 317 203.5 309Q177 301 151 301Q108 301 79 324Q50 347 50 390Q50 417 70 437Q90 457 121 457Q150 457 168.5 438.5Q187 420 187 389Q187 367 177 350Q177 344 189 344Q230 344 267 390L319 580Q298 561 271.5 553Q245 545 219 545Q176 545 147 568Q118 591 118 634Q118 663 138 682Q158 701 189 701Q219 701 237 682Q255 663 255 633Q255 623 252 612.5Q249 602 245 594Q245 588 257 588Q298 588 334 633L390 834Q369 815 342.5 807Q316 799 290 799Q247 799 218 822Q189 845 189 888Q189 917 209 936Q229 955 260 955Q290 955 308 936Q326 917 326 887Q326 877 323 866.5Q320 856 316 848Q316 842 328 842Q382 842 433 928L451 928L191 -4Z",
-      "viewBox": "-26.72 -1031.72 554.44 1112.44"
-    },
-    "info": {
-      "category": "music",
-      "unicodeName": "MUSICAL SYMBOL THIRTY-SECOND REST",
-      "block": "Musical Symbols",
-      "script": "Common",
-      "age": "3.1",
-      "generalCategory": "So",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": {
-        "matches": [
-          {
-            "glyphName": "rest32nd",
-            "smuflCodepoint": "U+E4E8",
-            "unicodeCodepoint": "U+1D140",
-            "description": "32nd (demisemiquaver) rest",
-            "classes": [
-              "combiningStaffPositions",
-              "rests"
-            ]
-          }
-        ]
-      },
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "西洋楽譜において演奏のタイミングや休止を指示する音楽記号の一つです。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "32分音符と同等の長さを表す32分休符（demisemiquaver rest）を意味します。",
-        "etymology": "",
-        "history": "",
-        "structure": "",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "標準音楽記号フォント仕様（SMuFL）では、休符群（rests）および五線譜位置結合群（combiningStaffPositions）のカテゴリに分類されています。",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "namesList:alias",
-          "text": "demisemiquaver rest",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "smufl:glyph",
-          "text": "rest32nd: 32nd (demisemiquaver) rest",
-          "source": "SMuFL",
-          "strength": "strong"
-        },
-        {
-          "kind": "smufl:classes",
-          "text": "combiningStaffPositions, rests",
-          "source": "SMuFL",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "W3C Community Group Standard Music Font Layout (SMuFL)",
-          "url": "https://www.w3.org/community/music-notation/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "SMuFL glyphnames",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/glyphnames.json"
-        },
-        {
-          "name": "SMuFL classes",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-11-30",
     "category": "punctuation",
     "codePoint": "2329",
@@ -265,6 +140,132 @@
         {
           "name": "Unicode UTR #25",
           "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-01",
+    "category": "ancient",
+    "codePoint": "13087",
+    "character": "𓂇",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M222 571Q221 541 217 511.5Q213 482 200.5 458Q188 434 164.5 418Q141 402 102 401L94 392L94 386Q130 355 148 321Q166 287 175.5 250Q185 213 189 173.5Q193 134 200 93Q204 70 210.5 50Q217 30 227 13L239 13Q240 22 241 46.5Q242 71 242 106Q242 141 242 183.5Q242 226 242 271Q242 318 242 364Q242 410 241.5 450.5Q241 491 240.5 522.5Q240 554 240 572ZM670 129Q672 138 675 148.5Q678 159 682 168Q686 177 693.5 184Q701 191 713 194Q743 203 772 203Q787 203 802.5 194.5Q818 186 830 172.5Q842 159 849.5 143.5Q857 128 857 114Q857 58 827.5 28Q798 -2 742 -2Q722 -2 694 18Q666 38 633 71.5Q600 105 563 148.5Q526 192 489.5 240Q453 288 417.5 337Q382 386 351.5 430Q321 474 296 509.5Q271 545 256 566Q256 539 257 489Q258 439 258 378.5Q258 318 258.5 254Q259 190 258.5 136Q258 82 257 45Q256 8 254 2Q253 0 250 -1.5Q247 -3 246 -3L222 -3Q215 -3 208.5 10Q202 23 197 39.5Q192 56 188.5 71Q185 86 184 90Q177 130 173.5 168.5Q170 207 160.5 243.5Q151 280 133 313.5Q115 347 80 376Q76 379 77 388Q78 397 80 400Q82 402 88 409.5Q94 417 98 417Q134 418 154 430.5Q174 443 184.5 462Q195 481 198.5 503Q202 525 202.5 543.5Q203 562 204.5 574Q206 586 214 587L254 589Q256 589 258 587.5Q260 586 261 586Q274 568 298 534Q322 500 352.5 457Q383 414 418.5 364Q454 314 491.5 265Q529 216 566 170.5Q603 125 636 90.5Q669 56 696.5 35Q724 14 742 14Q841 14 841 114Q841 125 834.5 138Q828 151 818 162Q808 173 796 180Q784 187 772 187Q744 187 719 180L694 156L685 125Z",
+      "viewBox": "14.383999999999993 -651.416 905.032 716.832"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH D017",
+      "block": "Egyptian Hieroglyphs",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "5.2",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプトの聖刻文字で用いられる記号の一つ。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "「像」や「図像」を表す表語文字として機能する。",
+        "etymology": "",
+        "history": "",
+        "structure": "ウジャトの目の下部にある左右の模様を描いた形をしている。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "appearance",
+          "text": "The left and right lower marking of an udjat eye.",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "function",
+          "text": "Logogram (figure, image)",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "tꞽ.t",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "logogram (figure, image) : tꞽ.t",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "D017",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "D-09-012",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
         }
       ]
     }
