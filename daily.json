@@ -1,131 +1,5 @@
 {
   "current": {
-    "date": "2026-12-01",
-    "category": "ancient",
-    "codePoint": "13087",
-    "character": "𓂇",
-    "font": "UniHieroglyphica",
-    "svg": {
-      "path": "M222 571Q221 541 217 511.5Q213 482 200.5 458Q188 434 164.5 418Q141 402 102 401L94 392L94 386Q130 355 148 321Q166 287 175.5 250Q185 213 189 173.5Q193 134 200 93Q204 70 210.5 50Q217 30 227 13L239 13Q240 22 241 46.5Q242 71 242 106Q242 141 242 183.5Q242 226 242 271Q242 318 242 364Q242 410 241.5 450.5Q241 491 240.5 522.5Q240 554 240 572ZM670 129Q672 138 675 148.5Q678 159 682 168Q686 177 693.5 184Q701 191 713 194Q743 203 772 203Q787 203 802.5 194.5Q818 186 830 172.5Q842 159 849.5 143.5Q857 128 857 114Q857 58 827.5 28Q798 -2 742 -2Q722 -2 694 18Q666 38 633 71.5Q600 105 563 148.5Q526 192 489.5 240Q453 288 417.5 337Q382 386 351.5 430Q321 474 296 509.5Q271 545 256 566Q256 539 257 489Q258 439 258 378.5Q258 318 258.5 254Q259 190 258.5 136Q258 82 257 45Q256 8 254 2Q253 0 250 -1.5Q247 -3 246 -3L222 -3Q215 -3 208.5 10Q202 23 197 39.5Q192 56 188.5 71Q185 86 184 90Q177 130 173.5 168.5Q170 207 160.5 243.5Q151 280 133 313.5Q115 347 80 376Q76 379 77 388Q78 397 80 400Q82 402 88 409.5Q94 417 98 417Q134 418 154 430.5Q174 443 184.5 462Q195 481 198.5 503Q202 525 202.5 543.5Q203 562 204.5 574Q206 586 214 587L254 589Q256 589 258 587.5Q260 586 261 586Q274 568 298 534Q322 500 352.5 457Q383 414 418.5 364Q454 314 491.5 265Q529 216 566 170.5Q603 125 636 90.5Q669 56 696.5 35Q724 14 742 14Q841 14 841 114Q841 125 834.5 138Q828 151 818 162Q808 173 796 180Q784 187 772 187Q744 187 719 180L694 156L685 125Z",
-      "viewBox": "14.383999999999993 -651.416 905.032 716.832"
-    },
-    "info": {
-      "category": "ancient",
-      "unicodeName": "EGYPTIAN HIEROGLYPH D017",
-      "block": "Egyptian Hieroglyphs",
-      "script": "Egyptian_Hieroglyphs",
-      "age": "5.2",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "古代エジプトの聖刻文字で用いられる記号の一つ。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "「像」や「図像」を表す表語文字として機能する。",
-        "etymology": "",
-        "history": "",
-        "structure": "ウジャトの目の下部にある左右の模様を描いた形をしている。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "appearance",
-          "text": "The left and right lower marking of an udjat eye.",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "function",
-          "text": "Logogram (figure, image)",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "functionValue",
-          "text": "tꞽ.t",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:comment",
-          "text": "logogram (figure, image) : tꞽ.t",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "catalogIndex",
-          "text": "D017",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        },
-        {
-          "kind": "taxonomyIndex",
-          "text": "D-09-012",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
-          "url": "https://www.unicode.org/reports/tr57/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unikemet",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-02",
     "category": "math",
     "codePoint": "2268",
@@ -261,6 +135,143 @@
         {
           "name": "Unicode UTR #25",
           "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-03",
+    "category": "han",
+    "codePoint": "593B",
+    "character": "夻",
+    "font": "Noto Sans CJK JP",
+    "svg": {
+      "path": "M183 357L183 -78L259 -78L259 -14L728 -14L728 -76L806 -76L806 357ZM259 55L259 288L728 288L728 55ZM476 846C461 797 442 749 417 704L52 704L52 634L374 634C295 521 182 428 33 369C48 354 72 327 83 311C253 382 378 496 464 634L543 634C627 495 766 379 914 319C925 338 948 367 966 382C833 430 706 524 628 634L949 634L949 704L503 704C523 743 540 784 554 826Z",
+      "viewBox": "-41.64 -920.64 1082.28 1073.28"
+    },
+    "info": {
+      "category": "han",
+      "unicodeName": "CJK UNIFIED IDEOGRAPH-593B",
+      "block": "CJK Unified Ideographs",
+      "script": "Han",
+      "age": "1.1",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": {
+        "definition": "fish name",
+        "japaneseOn": null,
+        "japaneseKun": null,
+        "strokes": {
+          "total": "6",
+          "alternateTotal": null,
+          "radicalStroke": "37.3 30.3",
+          "adobeJapan1": null
+        },
+        "variants": {},
+        "numeric": {},
+        "irgSources": {
+          "kIRG_GSource": "GK-6867",
+          "kIRG_KPSource": "KP1-3940",
+          "kIRG_KSource": "K2-2B52"
+        },
+        "dictionary": {},
+        "sourceFiles": [
+          "Unihan_Readings.txt",
+          "Unihan_DictionaryLikeData.txt",
+          "Unihan_IRGSources.txt"
+        ]
+      },
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "特定の魚種を表す漢字としてUnicodeに収録されている文字です。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "特定の魚の名前を意味します。",
+        "etymology": "",
+        "history": "",
+        "structure": "総画数は6画であり、部首画数は37.3および30.3の数値が示されています。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "unihan:definition",
+          "text": "fish name",
+          "source": "Unicode Unihan",
+          "strength": "strong"
+        },
+        {
+          "kind": "unihan:totalStrokes",
+          "text": "6",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        },
+        {
+          "kind": "unihan:radicalStroke",
+          "text": "37.3 30.3",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        },
+        {
+          "kind": "unihan:irgSources",
+          "text": "kIRG_GSource=GK-6867; kIRG_KPSource=KP1-3940; kIRG_KSource=K2-2B52",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Unihan Database",
+          "url": "https://www.unicode.org/reports/tr38/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unihan",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"
         }
       ]
     }
