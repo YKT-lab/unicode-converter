@@ -1,100 +1,92 @@
 {
   "current": {
-    "date": "2026-12-02",
-    "category": "math",
-    "codePoint": "2268",
-    "character": "≨",
-    "font": "Noto Sans Math",
+    "date": "2026-12-04",
+    "category": "music",
+    "codePoint": "1D1BE",
+    "character": "𝆺𝅥𝅮",
+    "font": "Noto Music",
     "svg": {
-      "path": "M521 290L51 459L51 509L521 679L521 606L159 484L521 363ZM52 28L52 99L225 99L267 188L52 188L52 259L300 259L330 322L387 292L372 259L521 259L521 188L338 188L297 99L521 99L521 28L263 28L216 -73L158 -45L192 28Z",
-      "viewBox": "-9.160000000000004 -739.16 590.32 872.32"
+      "path": "M50 133L193 276L193 1009L219 1009Q226 963 235.5 931Q245 899 259.5 873.5Q274 848 296 821Q318 794 351 758Q416 686 441.5 629Q467 572 467 511Q467 407 379 259L363 259Q391 318 413.5 377.5Q436 437 436 491Q436 517 429 545Q422 573 407 602Q378 661 328 699Q278 737 219 741L219 276L359 135L203 -21Z",
+      "viewBox": "-32.400000000000006 -1091.4 581.8 1194.8"
     },
     "info": {
-      "category": "math",
-      "unicodeName": "LESS-THAN BUT NOT EQUAL TO",
-      "block": "Mathematical Operators",
+      "category": "music",
+      "unicodeName": "MUSICAL SYMBOL SEMIMINIMA BLACK",
+      "block": "Musical Symbols",
       "script": "Common",
-      "age": "1.1",
-      "generalCategory": "Sm",
+      "age": "3.1",
+      "generalCategory": "So",
       "aliases": [],
       "scriptExtensions": [],
-      "standardizedVariants": [
-        {
-          "sequence": [
-            "2268",
-            "FE00"
-          ],
-          "variationSelector": "FE00",
-          "description": "with vertical stroke",
-          "condition": ""
-        }
-      ],
-      "music": null,
+      "standardizedVariants": [],
+      "music": {
+        "matches": [
+          {
+            "glyphName": "mensuralWhiteFusa",
+            "smuflCodepoint": "U+E961",
+            "unicodeCodepoint": "U+1D1BE",
+            "description": "White mensural fusa",
+            "classes": [
+              "combiningStaffPositions"
+            ]
+          }
+        ]
+      },
       "emoji": null,
       "historical": null,
-      "math": {
-        "isMath": true,
-        "bracket": null,
-        "mirroredCodePoint": "2269"
-      },
+      "math": null,
       "han": null,
       "unicodeData": {
         "combiningClass": "0",
-        "bidiClass": "ON",
-        "decomposition": null,
+        "bidiClass": "L",
+        "decomposition": "1D1BC 1D16E",
         "decimalValue": null,
         "digitValue": null,
         "numericValue": null,
-        "bidiMirrored": true,
-        "unicode1Name": "LESS THAN BUT NOT EQUAL TO",
+        "bidiMirrored": false,
+        "unicode1Name": null,
         "simpleUppercase": null,
         "simpleLowercase": null,
         "simpleTitlecase": null
       },
-      "summary": "数学記号の一種で、二項間の大小比較や特定の不等関係を示す演算子である。",
+      "summary": "This musical symbol represents a specific rhythmic notation value used in historical mensural notation systems.",
       "descriptionSchema": 4,
       "sections": {
         "usage": "",
         "examples": "",
-        "meaning": "",
+        "meaning": "White mensural fusa",
         "etymology": "",
         "history": "",
-        "structure": "",
-        "related": "異体字セレクタFE00を付与することで否定線を垂直にした標準化バリエーションが存在するほか、双方向テキストにおける鏡像文字としてU+2269が対応している。また関連する文字としてU+2A87が参照されている。",
+        "structure": "Decomposed into characters 1D1BC and 1D16E.",
+        "related": "",
         "culture": "",
-        "unicodeInfo": "UnicodeのDerivedCorePropertiesにおいて、数学的性質を表すMathプロパティが割り当てられている。",
+        "unicodeInfo": "",
         "trivia": ""
       },
       "facts": [
         {
-          "kind": "namesList:crossReference",
-          "text": "(less-than and single-line not equal to - 2A87)",
+          "kind": "namesList:decomposition",
+          "text": "1D1BC 1D16E",
           "source": "Unicode NamesList",
           "strength": "supporting"
         },
         {
-          "kind": "namesList:variation",
-          "text": "2268 FE00 with vertical stroke",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
+          "kind": "smufl:glyph",
+          "text": "mensuralWhiteFusa: White mensural fusa",
+          "source": "SMuFL",
+          "strength": "strong"
         },
         {
-          "kind": "math:property",
-          "text": "Math",
-          "source": "Unicode DerivedCoreProperties",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:bidiMirror",
-          "text": "mirrored U+2269",
-          "source": "Unicode BidiMirroring",
+          "kind": "smufl:classes",
+          "text": "combiningStaffPositions",
+          "source": "SMuFL",
           "strength": "supporting"
         }
       ],
       "sources": [
         {
-          "name": "Unicode NamesList and Mathematical Characters",
-          "url": "https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/"
+          "name": "W3C Community Group Standard Music Font Layout (SMuFL)",
+          "url": "https://www.w3.org/community/music-notation/"
         },
         {
           "name": "Unicode DerivedName",
@@ -121,40 +113,32 @@
           "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
         },
         {
-          "name": "Unicode DerivedCoreProperties",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
+          "name": "SMuFL glyphnames",
+          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/glyphnames.json"
         },
         {
-          "name": "Unicode BidiBrackets",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
-        },
-        {
-          "name": "Unicode BidiMirroring",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
-        },
-        {
-          "name": "Unicode UTR #25",
-          "url": "https://www.unicode.org/reports/tr25/"
+          "name": "SMuFL classes",
+          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
         }
       ]
     }
   },
   "next": {
-    "date": "2026-12-03",
-    "category": "han",
-    "codePoint": "593B",
-    "character": "夻",
-    "font": "Noto Sans CJK JP",
+    "date": "2026-12-05",
+    "category": "ancient",
+    "codePoint": "13E35",
+    "character": "𓸵",
+    "font": "UniHieroglyphica",
     "svg": {
-      "path": "M183 357L183 -78L259 -78L259 -14L728 -14L728 -76L806 -76L806 357ZM259 55L259 288L728 288L728 55ZM476 846C461 797 442 749 417 704L52 704L52 634L374 634C295 521 182 428 33 369C48 354 72 327 83 311C253 382 378 496 464 634L543 634C627 495 766 379 914 319C925 338 948 367 966 382C833 430 706 524 628 634L949 634L949 704L503 704C523 743 540 784 554 826Z",
-      "viewBox": "-41.64 -920.64 1082.28 1073.28"
+      "path": "M945 651Q937 645 932 636L926 628Q926 626 924 624L922 622L920 620Q919 618 919 613.5Q919 609 918 606Q916 597 908.5 596.5Q901 596 898 605Q894 619 884.5 629.5Q875 640 863 651L864 652Q862 653 860 653.5Q858 654 856 655Q844 655 841 653Q862 642 871.5 615.5Q881 589 884 567L894 556Q896 556 896.5 555.5Q897 555 899 555Q915 554 923 559.5Q931 565 935 574.5Q939 584 940.5 595.5Q942 607 945 619Q947 627 951 638.5Q955 650 963 655Q960 655 955 653Q950 651 945 651ZM909 637Q909 638 910 638L915 647Q919 652 922.5 657Q926 662 931 665Q929 676 923 684.5Q917 693 910 700L905 705Q899 697 893.5 684.5Q888 672 882 662Q895 650 906 635ZM606 663Q616 655 621 649Q626 643 630 635Q633 640 636.5 645Q640 650 644 653L647 655L649 657L650 658L655 663Q653 674 645.5 685Q638 696 630 706Q614 687 606 663ZM669 651Q665 645 662 642Q660 640 659.5 640Q659 640 657 638L656 637Q650 632 646.5 623Q643 614 641 606Q639 597 632 596.5Q625 596 622 604Q618 614 615 620Q612 626 609 631Q606 636 601 640.5Q596 645 588 651L588 652Q582 654 580 655Q570 655 567 654Q577 648 584.5 638Q592 628 597 615.5Q602 603 604.5 590Q607 577 609 567L619 556Q621 556 621.5 555.5Q622 555 624 555Q649 554 653 563.5Q657 573 660 594Q663 611 668.5 627.5Q674 644 689 655Q685 655 679.5 653.5Q674 652 669 651ZM396 651Q392 648 387.5 642.5Q383 637 381 634L379 631Q378 629 377.5 627.5Q377 626 375 624L373 622L371 620Q370 618 370 613.5Q370 609 369 606Q367 597 359.5 596.5Q352 596 349 605Q346 618 336 630.5Q326 643 315 651Q313 653 307 655Q297 655 293 654Q308 646 315 630Q322 614 326.5 597.5Q331 581 335.5 568Q340 555 350 555Q366 554 374 560Q382 566 386 575.5Q390 585 391.5 596.5Q393 608 396 620Q398 628 402 639Q406 650 414 655Q411 655 406 653.5Q401 652 396 651ZM360 637Q360 638 362 640L363 643Q365 648 370.5 654Q376 660 382 665Q380 675 374 684Q368 693 361 700L356 705Q350 697 344.5 684.5Q339 672 333 662Q340 656 346 649.5Q352 643 357 635ZM1118 10Q1140 17 1145.5 26Q1151 35 1151 60Q1151 72 1136.5 81Q1122 90 1106 90L162 90Q144 90 132 80.5Q120 71 120 54Q120 37 130.5 23.5Q141 10 156 10ZM1042 110L1042 382Q1042 388 1047 390Q1052 392 1057.5 394Q1063 396 1068 399.5Q1073 403 1073 411Q1073 415 1070 428.5Q1067 442 1062 459.5Q1057 477 1051.5 494Q1046 511 1041 521Q1034 493 1023 466.5Q1012 440 1012 411Q1012 405 1016.5 401.5Q1021 398 1026.5 395.5Q1032 393 1036.5 390Q1041 387 1041 382L1041 110ZM770 110L770 377Q770 382 774.5 384.5Q779 387 784 390Q789 393 793.5 397.5Q798 402 798 411Q798 418 794.5 433.5Q791 449 786 466Q781 483 775.5 498.5Q770 514 765 522Q761 514 756.5 498Q752 482 748 464.5Q744 447 741.5 431Q739 415 739 408Q739 405 745 399Q751 393 753 390Q757 388 763 385.5Q769 383 769 377L769 110ZM493 110L493 382Q493 388 498 390Q503 392 508.5 394Q514 396 519 399.5Q524 403 524 411Q524 417 520 432Q516 447 511 465Q506 483 500.5 500Q495 517 491 526Q480 500 472 469.5Q464 439 464 411Q464 405 468.5 401.5Q473 398 478 395Q483 392 487.5 389.5Q492 387 492 382L492 110ZM221 110L221 377Q221 382 225.5 384.5Q230 387 235 389.5Q240 392 244.5 396.5Q249 401 249 411Q249 415 246 430Q243 445 238 463Q233 481 227 498Q221 515 216 523Q213 514 208.5 496Q204 478 200 460Q196 442 193 427Q190 412 190 408Q190 403 194.5 399Q199 395 205 391.5Q211 388 215.5 384.5Q220 381 220 377L220 110ZM156 -10Q143 -10 132.5 -4Q122 2 115 11.5Q108 21 104 32Q100 43 100 54Q100 82 119.5 96Q139 110 162 110L200 110L200 370Q190 375 180 385.5Q170 396 170 408Q170 412 173.5 432.5Q177 453 182.5 476.5Q188 500 194.5 520.5Q201 541 207 545L209 545L212 546L215 547Q226 547 236 527.5Q246 508 253.5 484Q261 460 265 438Q269 416 269 411Q269 399 261.5 386.5Q254 374 241 369L241 110L340 110L340 537Q325 542 318.5 558.5Q312 575 307.5 592Q303 609 296.5 623Q290 637 274 638Q266 638 264.5 644Q263 650 267 657Q271 664 281 669.5Q291 675 308 675Q311 675 314 674L316 673Q318 677 323.5 688.5Q329 700 335.5 710.5Q342 721 349.5 727Q357 733 363 727Q374 715 385 702Q396 689 401 673Q416 677 427.5 674Q439 671 445 665Q451 659 451 653Q451 647 444 645L424 638Q416 626 413.5 611Q411 596 408 582Q405 568 399 556.5Q393 545 379 539L379 110L472 110L472 375Q462 380 453 388.5Q444 397 444 411Q444 419 446.5 440Q449 461 454.5 484.5Q460 508 467.5 527Q475 546 486 549L489 550L494 550Q502 550 510.5 530Q519 510 526.5 485Q534 460 539 437.5Q544 415 544 411Q544 394 534 386Q524 378 513 374L513 110L613 110L613 537Q607 539 598.5 548Q590 557 589 562Q588 569 585.5 582Q583 595 578 607.5Q573 620 565 629Q557 638 546 638Q538 638 536 643.5Q534 649 538.5 656Q543 663 553.5 669Q564 675 580 675Q582 675 583.5 674.5Q585 674 586 674L588 673Q589 676 594.5 687.5Q600 699 607.5 710Q615 721 623 727Q631 733 637 727Q647 718 657.5 703.5Q668 689 673 673Q690 677 700 675Q710 673 721 661Q727 654 724 650.5Q721 647 714.5 644Q708 641 700.5 637Q693 633 689 625Q682 613 680.5 599.5Q679 586 677 574Q675 562 669.5 552Q664 542 651 538L651 110L749 110L749 370Q740 374 729.5 386Q719 398 719 408Q719 412 722 434Q725 456 731 481Q737 506 745.5 526.5Q754 547 764 547Q775 547 785 527.5Q795 508 802.5 484Q810 460 814 438Q818 416 818 411Q818 398 810 386.5Q802 375 790 370L790 110L888 110L888 537Q882 539 873.5 548Q865 557 864 562Q863 570 860.5 582.5Q858 595 853 607Q848 619 840.5 628Q833 637 822 638Q815 638 813.5 644Q812 650 816 657Q820 664 830 669.5Q840 675 857 675Q860 675 863 674L865 673Q867 677 872.5 688.5Q878 700 884.5 710.5Q891 721 898.5 727Q906 733 912 727Q923 715 934 702Q945 689 950 673Q965 677 976.5 674Q988 671 994 665Q1000 659 1000 653Q1000 647 993 645L973 638Q965 626 962.5 611Q960 596 957 582Q954 568 948 556.5Q942 545 928 539L928 110L1021 110L1021 375Q1011 380 1001.5 388.5Q992 397 992 411Q992 428 996 444Q1000 460 1005.5 476Q1011 492 1016.5 507.5Q1022 523 1024 540Q1025 545 1028.5 547Q1032 549 1036 550L1038 550Q1048 550 1058 530Q1068 510 1076 485Q1084 460 1088.5 437.5Q1093 415 1093 411Q1093 394 1083 386Q1073 378 1062 374L1062 110L1106 110Q1114 110 1125.5 107Q1137 104 1147 98Q1157 92 1164 82.5Q1171 73 1171 60Q1171 31 1163 16Q1155 1 1124 -10L1118 9L1118 -10Z",
+      "viewBox": "14.319999999999993 -815.6800000000001 1242.3600000000001 911.36"
     },
     "info": {
-      "category": "han",
-      "unicodeName": "CJK UNIFIED IDEOGRAPH-593B",
-      "block": "CJK Unified Ideographs",
-      "script": "Han",
-      "age": "1.1",
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH-13E35",
+      "block": "Egyptian Hieroglyphs Extended-A",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "16.0",
       "generalCategory": "Lo",
       "aliases": [],
       "scriptExtensions": [],
@@ -163,30 +147,7 @@
       "emoji": null,
       "historical": null,
       "math": null,
-      "han": {
-        "definition": "fish name",
-        "japaneseOn": null,
-        "japaneseKun": null,
-        "strokes": {
-          "total": "6",
-          "alternateTotal": null,
-          "radicalStroke": "37.3 30.3",
-          "adobeJapan1": null
-        },
-        "variants": {},
-        "numeric": {},
-        "irgSources": {
-          "kIRG_GSource": "GK-6867",
-          "kIRG_KPSource": "KP1-3940",
-          "kIRG_KSource": "K2-2B52"
-        },
-        "dictionary": {},
-        "sourceFiles": [
-          "Unihan_Readings.txt",
-          "Unihan_DictionaryLikeData.txt",
-          "Unihan_IRGSources.txt"
-        ]
-      },
+      "han": null,
       "unicodeData": {
         "combiningClass": "0",
         "bidiClass": "L",
@@ -200,15 +161,15 @@
         "simpleLowercase": null,
         "simpleTitlecase": null
       },
-      "summary": "特定の魚種を表す漢字としてUnicodeに収録されている文字です。",
+      "summary": "エジプト文字の拡張に含まれる、古代のテキストで用いられた用字の一つです。",
       "descriptionSchema": 4,
       "sections": {
         "usage": "",
         "examples": "",
-        "meaning": "特定の魚の名前を意味します。",
+        "meaning": "音符として機能する文字です。",
         "etymology": "",
         "history": "",
-        "structure": "総画数は6画であり、部首画数は37.3および30.3の数値が示されています。",
+        "structure": "3本の垂直な花の茎と4つのつぼみからなる、パピルスが生えた池の姿をしています。",
         "related": "",
         "culture": "",
         "unicodeInfo": "",
@@ -216,34 +177,46 @@
       },
       "facts": [
         {
-          "kind": "unihan:definition",
-          "text": "fish name",
-          "source": "Unicode Unihan",
+          "kind": "appearance",
+          "text": "A pool with papyrus flowers, consisting of three vertical flowers and four buds.",
+          "source": "Unicode Unikemet",
           "strength": "strong"
         },
         {
-          "kind": "unihan:totalStrokes",
-          "text": "6",
-          "source": "Unicode Unihan",
+          "kind": "function",
+          "text": "Phonemogram",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "šꜣ",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "phonemogram : šꜣ",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "M008I",
+          "source": "Unicode Unikemet",
           "strength": "supporting"
         },
         {
-          "kind": "unihan:radicalStroke",
-          "text": "37.3 30.3",
-          "source": "Unicode Unihan",
-          "strength": "supporting"
-        },
-        {
-          "kind": "unihan:irgSources",
-          "text": "kIRG_GSource=GK-6867; kIRG_KPSource=KP1-3940; kIRG_KSource=K2-2B52",
-          "source": "Unicode Unihan",
+          "kind": "taxonomyIndex",
+          "text": "M-06-028",
+          "source": "Unicode Unikemet",
           "strength": "supporting"
         }
       ],
       "sources": [
         {
-          "name": "Unicode Unihan Database",
-          "url": "https://www.unicode.org/reports/tr38/"
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
         },
         {
           "name": "Unicode DerivedName",
@@ -270,8 +243,8 @@
           "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
         },
         {
-          "name": "Unicode Unihan",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
         }
       ]
     }
