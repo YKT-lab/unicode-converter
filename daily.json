@@ -1,129 +1,5 @@
 {
   "current": {
-    "date": "2026-12-04",
-    "category": "music",
-    "codePoint": "1D1BE",
-    "character": "𝆺𝅥𝅮",
-    "font": "Noto Music",
-    "svg": {
-      "path": "M50 133L193 276L193 1009L219 1009Q226 963 235.5 931Q245 899 259.5 873.5Q274 848 296 821Q318 794 351 758Q416 686 441.5 629Q467 572 467 511Q467 407 379 259L363 259Q391 318 413.5 377.5Q436 437 436 491Q436 517 429 545Q422 573 407 602Q378 661 328 699Q278 737 219 741L219 276L359 135L203 -21Z",
-      "viewBox": "-32.400000000000006 -1091.4 581.8 1194.8"
-    },
-    "info": {
-      "category": "music",
-      "unicodeName": "MUSICAL SYMBOL SEMIMINIMA BLACK",
-      "block": "Musical Symbols",
-      "script": "Common",
-      "age": "3.1",
-      "generalCategory": "So",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": {
-        "matches": [
-          {
-            "glyphName": "mensuralWhiteFusa",
-            "smuflCodepoint": "U+E961",
-            "unicodeCodepoint": "U+1D1BE",
-            "description": "White mensural fusa",
-            "classes": [
-              "combiningStaffPositions"
-            ]
-          }
-        ]
-      },
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": "1D1BC 1D16E",
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "This musical symbol represents a specific rhythmic notation value used in historical mensural notation systems.",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "White mensural fusa",
-        "etymology": "",
-        "history": "",
-        "structure": "Decomposed into characters 1D1BC and 1D16E.",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "namesList:decomposition",
-          "text": "1D1BC 1D16E",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "smufl:glyph",
-          "text": "mensuralWhiteFusa: White mensural fusa",
-          "source": "SMuFL",
-          "strength": "strong"
-        },
-        {
-          "kind": "smufl:classes",
-          "text": "combiningStaffPositions",
-          "source": "SMuFL",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "W3C Community Group Standard Music Font Layout (SMuFL)",
-          "url": "https://www.w3.org/community/music-notation/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "SMuFL glyphnames",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/glyphnames.json"
-        },
-        {
-          "name": "SMuFL classes",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-05",
     "category": "ancient",
     "codePoint": "13E35",
@@ -209,6 +85,126 @@
         {
           "kind": "taxonomyIndex",
           "text": "M-06-028",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-06",
+    "category": "ancient",
+    "codePoint": "13405",
+    "character": "𓐅",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M408 38Q408 28 398 28L38 28Q28 28 28 38L28 100Q28 110 38 110L398 110Q408 110 408 100ZM388 90L48 90L48 48L388 48ZM408 191Q408 181 398 181L38 181Q28 181 28 191L28 253Q28 263 38 263L398 263Q408 263 408 253ZM388 243L48 243L48 201L388 201Z",
+      "viewBox": "-2.400000000000002 -293.4 440.8 295.8"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH Z016A",
+      "block": "Egyptian Hieroglyphs",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "5.2",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプトで用いられたヒエログリフの文字体系に含まれる記号の一つである。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "数量の「2」を表す表語文字として機能する。",
+        "etymology": "",
+        "history": "",
+        "structure": "",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": "Unicodeの公式文書（NamesList）には、エジプト語における「2」の翻字表記である「sn.w」が注記されている。"
+      },
+      "facts": [
+        {
+          "kind": "function",
+          "text": "Logogram (two)",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "sn.w",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "logogram (two) : sn.w",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "Z016A",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "Z-01-035",
           "source": "Unicode Unikemet",
           "strength": "supporting"
         }
