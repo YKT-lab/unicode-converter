@@ -1,131 +1,5 @@
 {
   "current": {
-    "date": "2026-12-08",
-    "category": "ancient",
-    "codePoint": "14200",
-    "character": "𔈀",
-    "font": "UniHieroglyphica",
-    "svg": {
-      "path": "M120 280L120 264L778 264L778 280ZM510 10L528 10L528 244L510 244ZM306 244Q310 237 315.5 231Q321 225 326 218Q345 196 362.5 179.5Q380 163 399 151Q418 139 440 130.5Q462 122 490 116L490 244ZM490 95Q459 102 435 111.5Q411 121 390.5 133.5Q370 146 351 163.5Q332 181 311 205Q303 213 295.5 223Q288 233 283 244L279 244Q300 213 320.5 186.5Q341 160 365.5 140Q390 120 420.5 106.5Q451 93 490 89ZM548 111Q551 110 558 110Q567 110 580.5 115.5Q594 121 606.5 128.5Q619 136 627.5 145Q636 154 636 162L636 190Q636 193 633 200Q630 207 626 215.5Q622 224 617.5 231.5Q613 239 609 244L548 244ZM633 244Q641 231 648.5 215.5Q656 200 656 190L656 162Q656 148 644.5 135Q633 122 617 112Q601 102 584.5 96Q568 90 558 90Q551 90 548 91L548 85Q568 85 586 88Q602 91 616.5 99Q631 107 642 119Q653 131 659.5 145.5Q666 160 666 176Q666 195 658.5 212Q651 229 640 244ZM254 666Q250 614 246.5 558Q243 502 240.5 452.5Q238 403 237.5 366Q237 329 239 314L239 309L245 303L254 302L263 308L265 314Q272 338 271.5 383Q271 428 267.5 479Q264 530 259.5 580Q255 630 254 666ZM232 868Q228 866 225 866Q206 868 197 854Q188 840 188 818Q188 804 193 785.5Q198 767 206 750.5Q214 734 225.5 722Q237 710 249 710L252 711L259 713L259 712L260 712Q269 714 277.5 727.5Q286 741 293.5 758Q301 775 305.5 793Q310 811 310 822Q310 838 302.5 847Q295 856 283 860.5Q271 865 257.5 866.5Q244 868 232 868ZM251 887Q249 889 247 890Q243 888 242 888Q244 888 246.5 887.5Q249 887 251 887ZM484 662Q480 608 476.5 550.5Q473 493 471 443.5Q469 394 468 359Q467 324 469 314L469 309L475 303L484 302L493 308L495 314Q502 338 501.5 382Q501 426 497.5 476.5Q494 527 489.5 576.5Q485 626 484 662ZM462 868Q458 866 455 866Q436 868 427 854Q418 840 418 818Q418 804 423 785.5Q428 767 436 750.5Q444 734 455.5 722Q467 710 479 710L482 711L489 713L489 712L490 712Q499 714 507.5 727.5Q516 741 523.5 758Q531 775 535.5 793Q540 811 540 822Q540 838 532.5 847Q525 856 513 860.5Q501 865 487.5 866.5Q474 868 462 868ZM481 887Q479 889 477 890Q473 888 472 888Q474 888 476.5 887.5Q479 887 481 887ZM714 662Q710 608 706.5 551.5Q703 495 700.5 446.5Q698 398 697.5 362Q697 326 699 314L699 309L705 303L714 302L723 308L725 314Q732 338 731.5 382Q731 426 727.5 476.5Q724 527 719.5 576.5Q715 626 714 662ZM692 868Q688 866 685 866Q666 868 657 854Q648 840 648 818Q648 804 653 785.5Q658 767 666 750.5Q674 734 685.5 722Q697 710 709 710L712 711L719 713L719 712L720 712Q729 714 737.5 727.5Q746 741 753.5 758Q761 775 765.5 793Q770 811 770 822Q770 838 762.5 847Q755 856 743 860.5Q731 865 717.5 866.5Q704 868 692 868ZM711 887Q709 889 707 890Q703 888 702 888Q704 888 706.5 887.5Q709 887 711 887ZM692 694Q676 700 664 716Q652 732 644 751Q636 770 632 788.5Q628 807 628 818Q628 828 630.5 840Q633 852 638.5 862Q644 872 653.5 878.5Q663 885 677 886Q679 898 691.5 905.5Q704 913 712 909Q726 904 729.5 899.5Q733 895 735 884Q758 879 774 865Q790 851 790 822Q790 812 786 793.5Q782 775 774.5 755.5Q767 736 756 719Q745 702 732 695Q734 647 739.5 599.5Q745 552 749.5 504Q754 456 754 408.5Q754 361 745 314Q744 305 742 300L788 300Q798 300 798 290L798 254Q798 244 788 244L664 244Q674 229 680 212Q686 195 686 176Q686 156 678 137.5Q670 119 656.5 105Q643 91 625.5 81Q608 71 590 68Q569 65 548 65L548 0Q548 -10 538 -10L500 -10Q490 -10 490 0L490 69Q445 74 410.5 89Q376 104 349 127.5Q322 151 299.5 180.5Q277 210 255 244L110 244Q100 244 100 254L100 290Q100 300 110 300L222 300Q219 305 218.5 309.5Q218 314 218 322L232 694Q216 700 204 716Q192 732 184 751Q176 770 172 788.5Q168 807 168 818Q168 828 170.5 840Q173 852 178.5 862Q184 872 193.5 878.5Q203 885 217 886Q219 898 231.5 905.5Q244 913 252 909Q266 904 269.5 899.5Q273 895 275 884Q298 879 314 865Q330 851 330 822Q330 812 326 793.5Q322 775 314.5 755.5Q307 736 296 719Q285 702 272 695Q274 647 279.5 599.5Q285 552 289.5 504Q294 456 294 408.5Q294 361 285 314Q284 305 282 300L452 300Q449 305 448.5 309.5Q448 314 448 322L462 694Q446 700 434 716Q422 732 414 751Q406 770 402 788.5Q398 807 398 818Q398 828 400.5 840Q403 852 408.5 862Q414 872 423.5 878.5Q433 885 447 886Q449 898 461.5 905.5Q474 913 482 909Q496 904 499.5 899.5Q503 895 505 884Q528 879 544 865Q560 851 560 822Q560 812 556 793.5Q552 775 544.5 755.5Q537 736 526 719Q515 702 502 695Q504 647 509.5 599.5Q515 552 519.5 504Q524 456 524 408.5Q524 361 515 314Q514 305 512 300L682 300Q679 305 678.5 309.5Q678 314 678 322Z",
-      "viewBox": "26.368695652173912 -984.0226086956523 845.2626086956521 1067.6539130434783"
-    },
-    "info": {
-      "category": "ancient",
-      "unicodeName": "EGYPTIAN HIEROGLYPH-14200",
-      "block": "Egyptian Hieroglyphs Extended-A",
-      "script": "Egyptian_Hieroglyphs",
-      "age": "16.0",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "古代エジプトの文字体系において特定の神格の表記に使用される、複雑な複合図形である。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "タ・ツネンという神名の表記において音素文字として機能する。",
-        "etymology": "",
-        "history": "",
-        "structure": "洋ナシ型の頭部を持つ3本のメイスが横方向に並べられ、その下部に宗教的シンボル用の旗竿とループを持つ支持構造が組み合わさっている。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "appearance",
-          "text": "Three maces with a pear-shaped head, written vertically (T3), arranged horizontally, on top of a standard used for carrying religious symbols, with a short vertical pole, with a loop under the horizontal beam, running over the vertical pole (R56).",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "function",
-          "text": "Phonemogram (in (tꜣ)-ṯnn (divinity))",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "functionValue",
-          "text": "ṯnn",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:comment",
-          "text": "phonemogram (in (tꜣ)-ṯnn (divinity)) : ṯnn",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "catalogIndex",
-          "text": "T044",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        },
-        {
-          "kind": "taxonomyIndex",
-          "text": "T-01-055",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
-          "url": "https://www.unicode.org/reports/tr57/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unikemet",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-09",
     "category": "kana",
     "codePoint": "31F8",
@@ -225,6 +99,151 @@
         {
           "name": "Unicode NamesList",
           "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-10",
+    "category": "punctuation",
+    "codePoint": "2329",
+    "character": "〈",
+    "font": "Noto Sans JP",
+    "svg": {
+      "path": "M948 -57L885 -86L588 380L885 846L948 817L668 380Z",
+      "viewBox": "513.44 -920.56 509.12 1081.12"
+    },
+    "info": {
+      "category": "punctuation",
+      "unicodeName": "LEFT-POINTING ANGLE BRACKET",
+      "block": "Miscellaneous Technical",
+      "script": "Common",
+      "age": "1.1",
+      "generalCategory": "Ps",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": {
+        "isMath": false,
+        "bracket": {
+          "pairedCodePoint": "232A",
+          "type": "o"
+        },
+        "mirroredCodePoint": "232A"
+      },
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "ON",
+        "decomposition": "3008",
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": true,
+        "unicode1Name": "BRA",
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "左向きに尖った角を持つ開き括弧の記号です。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "",
+        "etymology": "",
+        "history": "",
+        "structure": "正準等価分解として山括弧の開き（U+3008）が定義されています。",
+        "related": "対となる閉じ括弧および双方向鏡像文字としてU+232Aが指定されているほか、小なり記号（U+003C）や数学用の左山括弧（U+27E8）、左山形引用符（U+2039）が関連文字として挙げられています。",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "namesList:crossReference",
+          "text": "(less-than sign - 003C)",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "namesList:crossReference",
+          "text": "(single left-pointing angle quotation mark - 2039)",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "namesList:crossReference",
+          "text": "(mathematical left angle bracket - 27E8)",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "namesList:decomposition",
+          "text": "3008 left angle bracket",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:bidiBracket",
+          "text": "paired U+232A (o)",
+          "source": "Unicode BidiBrackets",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:bidiMirror",
+          "text": "mirrored U+232A",
+          "source": "Unicode BidiMirroring",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode CLDR Japanese Emoji Annotations",
+          "url": "https://cldr.unicode.org/translation/characters/emoji-annotations"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode DerivedCoreProperties",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
+        },
+        {
+          "name": "Unicode BidiBrackets",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
+        },
+        {
+          "name": "Unicode BidiMirroring",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
+        },
+        {
+          "name": "Unicode UTR #25",
+          "url": "https://www.unicode.org/reports/tr25/"
         }
       ]
     }
