@@ -1,144 +1,5 @@
 {
   "current": {
-    "date": "2026-12-11",
-    "category": "punctuation",
-    "codePoint": "2309",
-    "character": "⌉",
-    "font": "Noto Sans Symbols",
-    "svg": {
-      "path": "M282 -80L282 730L51 730L51 794L353 794L353 -80Z",
-      "viewBox": "-18.92 -863.92 441.84000000000003 1013.84"
-    },
-    "info": {
-      "category": "punctuation",
-      "unicodeName": "RIGHT CEILING",
-      "block": "Miscellaneous Technical",
-      "script": "Common",
-      "age": "1.1",
-      "generalCategory": "Pe",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": {
-        "isMath": true,
-        "bracket": {
-          "pairedCodePoint": "2308",
-          "type": "c"
-        },
-        "mirroredCodePoint": "2308"
-      },
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "ON",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": true,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "数式や各種技術文書で用いられる閉じ括弧記号の一つです。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "",
-        "etymology": "",
-        "history": "",
-        "structure": "",
-        "related": "対となる左天井記号（U+2308）のほか、関連する形状として結合年金記号（U+20E7）や右上半括弧（U+2E23）が相互参照されています。",
-        "culture": "",
-        "unicodeInfo": "数学用文字（Math）としてのプロパティを持ち、双方向テキスト処理においてU+2308と対になる鏡像文字として扱われます。",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "namesList:crossReference",
-          "text": "(combining annuity symbol - 20E7)",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "namesList:crossReference",
-          "text": "(top right half bracket - 2E23)",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:property",
-          "text": "Math",
-          "source": "Unicode DerivedCoreProperties",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:bidiBracket",
-          "text": "paired U+2308 (c)",
-          "source": "Unicode BidiBrackets",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:bidiMirror",
-          "text": "mirrored U+2308",
-          "source": "Unicode BidiMirroring",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode CLDR Japanese Emoji Annotations",
-          "url": "https://cldr.unicode.org/translation/characters/emoji-annotations"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode DerivedCoreProperties",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
-        },
-        {
-          "name": "Unicode BidiBrackets",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
-        },
-        {
-          "name": "Unicode BidiMirroring",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
-        },
-        {
-          "name": "Unicode UTR #25",
-          "url": "https://www.unicode.org/reports/tr25/"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-12",
     "category": "punctuation",
     "codePoint": "230A",
@@ -233,6 +94,124 @@
         {
           "name": "Unicode CLDR Japanese Emoji Annotations",
           "url": "https://cldr.unicode.org/translation/characters/emoji-annotations"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode DerivedCoreProperties",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
+        },
+        {
+          "name": "Unicode BidiBrackets",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
+        },
+        {
+          "name": "Unicode BidiMirroring",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
+        },
+        {
+          "name": "Unicode UTR #25",
+          "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-13",
+    "category": "math",
+    "codePoint": "2982",
+    "character": "⦂",
+    "font": "Noto Sans Math",
+    "svg": {
+      "path": "M188 385Q151 385 120 404Q89 423 70 454Q51 485 51 522Q51 559 70 590Q89 621 120 640Q151 659 188 659Q225 659 256 640Q287 621 306 590Q325 559 325 522Q325 485 306 454Q287 423 256 404Q225 385 188 385ZM188 448Q218 448 240 469.5Q262 491 262 522Q262 553 240.5 574.5Q219 596 188 596Q157 596 135.5 574.5Q114 553 114 522Q114 491 136 469.5Q158 448 188 448ZM188 52Q151 52 120 71Q89 90 70 121Q51 152 51 189Q51 226 70 257Q89 288 120 307Q151 326 188 326Q225 326 256 307Q287 288 306 257Q325 226 325 189Q325 152 306 121Q287 90 256 71Q225 52 188 52ZM188 115Q218 115 240 136.5Q262 158 262 189Q262 220 240.5 241.5Q219 263 188 263Q157 263 135.5 241Q114 219 114 189Q114 158 136 136.5Q158 115 188 115Z",
+      "viewBox": "2.4399999999999977 -707.56 371.12 704.12"
+    },
+    "info": {
+      "category": "math",
+      "unicodeName": "Z NOTATION TYPE COLON",
+      "block": "Miscellaneous Mathematical Symbols-B",
+      "script": "Common",
+      "age": "3.2",
+      "generalCategory": "Sm",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": {
+        "isMath": true,
+        "bracket": null,
+        "mirroredCodePoint": null
+      },
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "ON",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "形式仕様記述言語であるZ記法向けに収録された、約物コロンに類する記号文字。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "",
+        "etymology": "",
+        "history": "",
+        "structure": "",
+        "related": "Unicodeの公式規格票において、形状が似ているチベット文字記号「rnam bcad」（U+0F7F）への相互参照が設定されている。",
+        "culture": "",
+        "unicodeInfo": "派生中核特性（DerivedCoreProperties）において、数学用文字であることを示す「Math」プロパティが付与されている。",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "namesList:crossReference",
+          "text": "(tibetan sign rnam bcad - 0F7F)",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:property",
+          "text": "Math",
+          "source": "Unicode DerivedCoreProperties",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode NamesList and Mathematical Characters",
+          "url": "https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/"
         },
         {
           "name": "Unicode DerivedName",
