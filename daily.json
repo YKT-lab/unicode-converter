@@ -1,123 +1,5 @@
 {
   "current": {
-    "date": "2026-12-13",
-    "category": "math",
-    "codePoint": "2982",
-    "character": "⦂",
-    "font": "Noto Sans Math",
-    "svg": {
-      "path": "M188 385Q151 385 120 404Q89 423 70 454Q51 485 51 522Q51 559 70 590Q89 621 120 640Q151 659 188 659Q225 659 256 640Q287 621 306 590Q325 559 325 522Q325 485 306 454Q287 423 256 404Q225 385 188 385ZM188 448Q218 448 240 469.5Q262 491 262 522Q262 553 240.5 574.5Q219 596 188 596Q157 596 135.5 574.5Q114 553 114 522Q114 491 136 469.5Q158 448 188 448ZM188 52Q151 52 120 71Q89 90 70 121Q51 152 51 189Q51 226 70 257Q89 288 120 307Q151 326 188 326Q225 326 256 307Q287 288 306 257Q325 226 325 189Q325 152 306 121Q287 90 256 71Q225 52 188 52ZM188 115Q218 115 240 136.5Q262 158 262 189Q262 220 240.5 241.5Q219 263 188 263Q157 263 135.5 241Q114 219 114 189Q114 158 136 136.5Q158 115 188 115Z",
-      "viewBox": "2.4399999999999977 -707.56 371.12 704.12"
-    },
-    "info": {
-      "category": "math",
-      "unicodeName": "Z NOTATION TYPE COLON",
-      "block": "Miscellaneous Mathematical Symbols-B",
-      "script": "Common",
-      "age": "3.2",
-      "generalCategory": "Sm",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": {
-        "isMath": true,
-        "bracket": null,
-        "mirroredCodePoint": null
-      },
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "ON",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "形式仕様記述言語であるZ記法向けに収録された、約物コロンに類する記号文字。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "",
-        "etymology": "",
-        "history": "",
-        "structure": "",
-        "related": "Unicodeの公式規格票において、形状が似ているチベット文字記号「rnam bcad」（U+0F7F）への相互参照が設定されている。",
-        "culture": "",
-        "unicodeInfo": "派生中核特性（DerivedCoreProperties）において、数学用文字であることを示す「Math」プロパティが付与されている。",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "namesList:crossReference",
-          "text": "(tibetan sign rnam bcad - 0F7F)",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:property",
-          "text": "Math",
-          "source": "Unicode DerivedCoreProperties",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode NamesList and Mathematical Characters",
-          "url": "https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode DerivedCoreProperties",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
-        },
-        {
-          "name": "Unicode BidiBrackets",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
-        },
-        {
-          "name": "Unicode BidiMirroring",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
-        },
-        {
-          "name": "Unicode UTR #25",
-          "url": "https://www.unicode.org/reports/tr25/"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-14",
     "category": "ancient",
     "codePoint": "13094",
@@ -203,6 +85,132 @@
         {
           "kind": "taxonomyIndex",
           "text": "D-18-008",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-15",
+    "category": "ancient",
+    "codePoint": "13F56",
+    "character": "𓽖",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M110 -10Q100 -10 100 0L100 900Q100 910 110 910L986 910Q996 910 996 900L996 0Q996 -10 986 -10ZM976 10L976 890L120 890L120 10ZM142 22Q132 22 132 32L132 866Q132 876 142 876L952 876Q962 876 962 866L962 32Q962 22 952 22ZM942 42L942 856L580 856L580 42ZM560 42L560 856L536 856L536 42ZM516 42L516 856L152 856L152 42Z",
+      "viewBox": "26.39999999999999 -983.6 1043.2 1067.2"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH-13F56",
+      "block": "Egyptian Hieroglyphs Extended-A",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "16.0",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプトの聖刻文字（ヒエログリフ）の拡張ブロックに収録された記号の一つです。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "神殿や邸宅、領地などを表す表語文字として用いられます。",
+        "etymology": "",
+        "history": "",
+        "structure": "縦に2つ並べられた長方形が連結した字形をしています。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "appearance",
+          "text": "Two rectangles, written vertically, connected together.",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "function",
+          "text": "Logogram (temple, mansion, estate)",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "ḥw.t",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "logogram (temple, mansion, estate) : ḥw.t",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "O285A",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "O-03-002",
           "source": "Unicode Unikemet",
           "strength": "supporting"
         }
