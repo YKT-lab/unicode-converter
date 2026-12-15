@@ -1,131 +1,5 @@
 {
   "current": {
-    "date": "2026-12-14",
-    "category": "ancient",
-    "codePoint": "13094",
-    "character": "𓂔",
-    "font": "UniHieroglyphica",
-    "svg": {
-      "path": "M379 357L450 273L450 281L385 357ZM410 357L450 307L450 357ZM470 357L470 246L470 10L474 10L474 357ZM183 327Q182 327 176 333Q170 339 162.5 346Q155 353 148.5 359.5Q142 366 142 366Q124 380 112 396.5Q100 413 100 440L100 442Q100 443 102 447L104 455L109 467Q109 468 111 470Q113 472 114 473L120 476L124 478Q127 480 130 480Q144 480 151.5 478Q159 476 163 471.5Q167 467 169.5 459.5Q172 452 175 441Q177 438 175 431.5Q173 425 173 423Q176 415 179 411Q189 408 209 407.5Q229 407 239 407L266 407Q263 410 260.5 413Q258 416 255 419Q251 423 248.5 436Q246 449 244 464.5Q242 480 241 493.5Q240 507 240 512Q240 564 250 615Q260 666 260 719L260 718L257 725Q249 742 240.5 763Q232 784 232 802Q232 809 235.5 826.5Q239 844 246 862Q253 880 262.5 894Q272 908 284 908L287 907Q301 902 301.5 892.5Q302 883 296.5 871Q291 859 284.5 847.5Q278 836 278 828Q278 811 284.5 795.5Q291 780 296 764Q300 766 302 777Q304 788 306 800Q308 812 311 822Q314 832 322 834Q328 835 337 835Q346 835 346 824L346 818Q346 815 344 811.5Q342 808 341 806Q346 788 347 782.5Q348 777 347 774.5Q346 772 343.5 767.5Q341 763 338 746Q336 740 327 733.5Q318 727 318 716Q318 690 322 666Q326 642 326 616L326 542Q326 540 325 528Q324 516 324 502Q324 488 325.5 476Q327 464 331 463Q338 461 352.5 462Q367 463 374 464Q391 465 415.5 466.5Q440 468 474 468Q480 468 484.5 464.5Q489 461 494 458Q499 461 503.5 464.5Q508 468 514 468L663 468L668 471Q672 495 672 521Q672 547 673 571Q673 590 673.5 609Q674 628 674 644.5Q674 661 674 673Q674 685 674 690L674 719Q660 737 650 759Q640 781 651 805Q646 816 646 820Q646 824 655 833Q658 836 662 836L668 836Q674 836 678 831.5Q682 827 684 820.5Q686 814 687 807Q688 800 688 796L688 795L686 780L696 765L700 764L704 765Q709 776 712.5 794.5Q716 813 716 824Q716 831 710 843Q704 855 698 868Q692 881 689.5 891.5Q687 902 694 905Q698 907 703.5 909.5Q709 912 714 907Q721 898 729.5 887.5Q738 877 745 864.5Q752 852 757 838.5Q762 825 762 812Q762 799 758 785.5Q754 772 749 760Q744 748 740 738Q736 728 736 724Q736 674 744 625Q752 576 752 526L752 468Q752 456 745.5 439Q739 422 728 408L752 408Q762 408 762 398L762 357L494 357L494 0Q494 -10 484 -10L460 -10Q450 -10 450 0L450 242L353 357L263 357Q261 352 256 340Q251 328 242 328ZM742 388L306 388L302 388Q286 388 270.5 387.5Q255 387 239 387Q234 387 223.5 387Q213 387 201 387.5Q189 388 178.5 390.5Q168 393 164 398Q154 410 153 417Q152 424 156 438L150 456Q143 460 132 460L129 458L126 457L123 448L121 441Q121 421 129 408.5Q137 396 154 382L187 348L236 348L250 374L742 374ZM263 850Q268 858 272.5 866Q277 874 279 883Q275 878 271 869Q267 860 263 850ZM729 852Q732 845 734 838.5Q736 832 736 824Q736 819 734.5 807Q733 795 730 782Q727 769 722.5 758Q718 747 712 746L702 744L698 744Q690 745 686.5 747Q683 749 680.5 752Q678 755 675.5 760Q673 765 668 773Q666 774 666 780Q665 773 670 762Q675 751 692 728Q692 727 693 725Q694 723 694 722L694 690Q694 642 693.5 595Q693 548 690 500Q690 497 690 490.5Q690 484 689 477Q688 470 686 463.5Q684 457 681 455Q680 454 674.5 451Q669 448 666 448L517 448Q507 442 502.5 439Q498 436 494 436Q490 436 485.5 439Q481 442 471 448Q439 448 408.5 445.5Q378 443 346 442Q327 441 317.5 447.5Q308 454 306 476Q305 487 305.5 503Q306 519 306 542L306 616Q306 642 302 666Q298 690 298 716Q298 728 304.5 736.5Q311 745 319 753Q321 760 322.5 766.5Q324 773 327 779Q326 783 324 789Q323 780 321 771Q319 762 315 755Q311 748 304 744.5Q297 741 286 744Q283 745 279.5 750.5Q276 756 273.5 763Q271 770 269 777Q267 784 266 787Q263 796 260.5 806Q258 816 258 828L258 834Q256 823 254 815Q252 807 252 802Q252 788 260 767.5Q268 747 275 733Q276 731 278 727Q280 723 280 720Q280 667 270 616Q260 565 260 512Q260 473 271 431Q278 424 286.5 416Q295 408 306 408L690 408Q697 408 704.5 414Q712 420 718 429Q724 438 728 448.5Q732 459 732 468L732 526Q732 576 724 625Q716 674 716 724Q716 731 720 741.5Q724 752 729 763.5Q734 775 738 787.5Q742 800 742 812Q742 831 729 852Z",
-      "viewBox": "26.37333333333332 -983.9600000000002 809.2533333333333 1067.5866666666668"
-    },
-    "info": {
-      "category": "ancient",
-      "unicodeName": "EGYPTIAN HIEROGLYPH D029",
-      "block": "Egyptian Hieroglyphs",
-      "script": "Egyptian_Hieroglyphs",
-      "age": "5.2",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "人体と儀礼用具を複合させた意匠を持つ古代エジプトの聖刻文字の一つです。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "霊魂や本質を意味する表語文字として機能します。",
-        "etymology": "",
-        "history": "",
-        "structure": "宗教的象徴を運ぶための旗竿の上に、手のひらを内側に向けてまっすぐ上方に掲げられた両腕が配置されています。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "appearance",
-          "text": "Two arms, raised upwards, with the forearms and hands vertical, hand palms inwards, on top of a standard used for carrying religious symbols (R12).",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "function",
-          "text": "Logogram (spirit, essence)",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "functionValue",
-          "text": "kꜣ",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:comment",
-          "text": "logogram (spirit, essence) : kꜣ",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "catalogIndex",
-          "text": "D029",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        },
-        {
-          "kind": "taxonomyIndex",
-          "text": "D-18-008",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
-          "url": "https://www.unicode.org/reports/tr57/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unikemet",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-15",
     "category": "ancient",
     "codePoint": "13F56",
@@ -247,6 +121,150 @@
         {
           "name": "Unicode Unikemet",
           "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-16",
+    "category": "arrows",
+    "codePoint": "21AE",
+    "character": "↮",
+    "font": "Noto Sans Math",
+    "svg": {
+      "path": "M218 197Q138 290 51 334L51 356Q138 400 218 493L262 493Q224 411 189 372L426 372L491 493L552 493L487 372L695 372Q660 411 622 493L666 493Q746 400 833 356L833 334Q746 290 666 197L622 197Q660 279 695 318L458 318L393 197L332 197L397 318L189 318Q224 279 262 197Z",
+      "viewBox": "-11.560000000000002 -555.56 907.12 421.12"
+    },
+    "info": {
+      "category": "arrows",
+      "unicodeName": "LEFT RIGHT ARROW WITH STROKE",
+      "block": "Arrows",
+      "script": "Common",
+      "age": "1.1",
+      "generalCategory": "Sm",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": {
+        "shortName": "斜線付き左右矢印",
+        "keywords": [
+          "斜線付き左右矢印"
+        ],
+        "properties": []
+      },
+      "historical": null,
+      "math": {
+        "isMath": true,
+        "bracket": null,
+        "mirroredCodePoint": null
+      },
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "ON",
+        "decomposition": "2194 0338",
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "双方向の矢印と打ち消しを表す斜線を組み合わせた記号です。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "CLDRの日本語データにおける名称は「斜線付き左右矢印」です。",
+        "etymology": "",
+        "history": "",
+        "structure": "標準的な構成として、左右矢印（U+2194）と結合用斜線（U+0338）の組み合わせが定義されています。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "namesList:comment",
+          "text": "negation of 2194",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:decomposition",
+          "text": "2194 0338",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "emoji:jaName",
+          "text": "斜線付き左右矢印",
+          "source": "CLDR Japanese annotations",
+          "strength": "strong"
+        },
+        {
+          "kind": "math:property",
+          "text": "Math",
+          "source": "Unicode DerivedCoreProperties",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode NamesList — Arrows",
+          "url": "https://www.unicode.org/charts/nameslist/n_2190.html"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Emoji data",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/emoji/emoji-data.txt"
+        },
+        {
+          "name": "CLDR Japanese annotations",
+          "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-annotations-full/annotations/ja/annotations.json"
+        },
+        {
+          "name": "Unicode DerivedCoreProperties",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
+        },
+        {
+          "name": "Unicode BidiBrackets",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
+        },
+        {
+          "name": "Unicode BidiMirroring",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
+        },
+        {
+          "name": "Unicode UTR #25",
+          "url": "https://www.unicode.org/reports/tr25/"
         }
       ]
     }
