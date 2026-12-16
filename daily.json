@@ -1,149 +1,5 @@
 {
   "current": {
-    "date": "2026-12-16",
-    "category": "arrows",
-    "codePoint": "21AE",
-    "character": "↮",
-    "font": "Noto Sans Math",
-    "svg": {
-      "path": "M218 197Q138 290 51 334L51 356Q138 400 218 493L262 493Q224 411 189 372L426 372L491 493L552 493L487 372L695 372Q660 411 622 493L666 493Q746 400 833 356L833 334Q746 290 666 197L622 197Q660 279 695 318L458 318L393 197L332 197L397 318L189 318Q224 279 262 197Z",
-      "viewBox": "-11.560000000000002 -555.56 907.12 421.12"
-    },
-    "info": {
-      "category": "arrows",
-      "unicodeName": "LEFT RIGHT ARROW WITH STROKE",
-      "block": "Arrows",
-      "script": "Common",
-      "age": "1.1",
-      "generalCategory": "Sm",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": {
-        "shortName": "斜線付き左右矢印",
-        "keywords": [
-          "斜線付き左右矢印"
-        ],
-        "properties": []
-      },
-      "historical": null,
-      "math": {
-        "isMath": true,
-        "bracket": null,
-        "mirroredCodePoint": null
-      },
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "ON",
-        "decomposition": "2194 0338",
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "双方向の矢印と打ち消しを表す斜線を組み合わせた記号です。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "CLDRの日本語データにおける名称は「斜線付き左右矢印」です。",
-        "etymology": "",
-        "history": "",
-        "structure": "標準的な構成として、左右矢印（U+2194）と結合用斜線（U+0338）の組み合わせが定義されています。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "namesList:comment",
-          "text": "negation of 2194",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:decomposition",
-          "text": "2194 0338",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "emoji:jaName",
-          "text": "斜線付き左右矢印",
-          "source": "CLDR Japanese annotations",
-          "strength": "strong"
-        },
-        {
-          "kind": "math:property",
-          "text": "Math",
-          "source": "Unicode DerivedCoreProperties",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode NamesList — Arrows",
-          "url": "https://www.unicode.org/charts/nameslist/n_2190.html"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Emoji data",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/emoji/emoji-data.txt"
-        },
-        {
-          "name": "CLDR Japanese annotations",
-          "url": "https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-annotations-full/annotations/ja/annotations.json"
-        },
-        {
-          "name": "Unicode DerivedCoreProperties",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
-        },
-        {
-          "name": "Unicode BidiBrackets",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
-        },
-        {
-          "name": "Unicode BidiMirroring",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
-        },
-        {
-          "name": "Unicode UTR #25",
-          "url": "https://www.unicode.org/reports/tr25/"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-17",
     "category": "math",
     "codePoint": "299C",
@@ -257,6 +113,153 @@
         {
           "name": "Unicode UTR #25",
           "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-18",
+    "category": "han",
+    "codePoint": "4A8F",
+    "character": "䪏",
+    "font": "Noto Sans CJK JP",
+    "svg": {
+      "path": "M158 452L342 452L342 362L158 362ZM857 559L857 184C829 255 780 362 735 449C741 486 744 523 746 559ZM679 839L679 666L679 627L480 627L480 -78L548 -78L548 159C563 150 582 135 592 125C653 195 690 273 713 352C750 273 784 190 803 135L857 160L857 9C857 -3 853 -7 842 -7C831 -7 794 -8 753 -6C762 -25 771 -56 774 -76C832 -76 870 -75 895 -63C920 -51 927 -29 927 8L927 627L749 627L749 666L749 839ZM548 181L548 559L676 559C668 433 641 297 548 181ZM337 618L231 618L243 703L337 703ZM194 840L186 762L82 762L82 703L179 703L167 618L47 618L47 557L446 557L446 618L402 618L402 762L250 762L258 836ZM41 248L41 189L100 189C95 139 88 85 81 46L250 46L250 -80L315 -80L315 46L432 46L432 106L315 106L315 189L443 189L443 248L315 248L315 309L409 309L409 505L94 505L94 309L250 309L250 248ZM250 189L250 106L153 106L165 189Z",
+      "viewBox": "-32.60000000000001 -913.6 1033.2 1067.2"
+    },
+    "info": {
+      "category": "han",
+      "unicodeName": "CJK UNIFIED IDEOGRAPH-4A8F",
+      "block": "CJK Unified Ideographs Extension A",
+      "script": "Han",
+      "age": "3.0",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": {
+        "definition": "weak; feeble; tender; delicate; soft, (dialect) to hang down the head and sleepy",
+        "japaneseOn": null,
+        "japaneseKun": null,
+        "strokes": {
+          "total": "13",
+          "alternateTotal": null,
+          "radicalStroke": "178.4",
+          "adobeJapan1": null
+        },
+        "variants": {
+          "kSimplifiedVariant": "U+293FC"
+        },
+        "numeric": {},
+        "irgSources": {
+          "kIRG_GSource": "G3-402F",
+          "kIRG_JSource": "JMJ-005493",
+          "kIRG_KPSource": "KP1-8609",
+          "kIRG_TSource": "T4-4161"
+        },
+        "dictionary": {},
+        "sourceFiles": [
+          "Unihan_Readings.txt",
+          "Unihan_DictionaryLikeData.txt",
+          "Unihan_Variants.txt",
+          "Unihan_IRGSources.txt"
+        ]
+      },
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "東アジアの文字体系において用いられるCJK統合漢字の一つです。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "弱い、繊細である、柔らかいといった状態や、方言で頭を垂れて眠がる様子を表します。",
+        "etymology": "",
+        "history": "",
+        "structure": "部首は韋部（第178部首）に属し、総画数は13画で余画は4画です。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "unihan:definition",
+          "text": "weak; feeble; tender; delicate; soft, (dialect) to hang down the head and sleepy",
+          "source": "Unicode Unihan",
+          "strength": "strong"
+        },
+        {
+          "kind": "unihan:totalStrokes",
+          "text": "13",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        },
+        {
+          "kind": "unihan:radicalStroke",
+          "text": "178.4",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        },
+        {
+          "kind": "unihan:simplifiedVariant",
+          "text": "U+293FC",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        },
+        {
+          "kind": "unihan:irgSources",
+          "text": "kIRG_GSource=G3-402F; kIRG_JSource=JMJ-005493; kIRG_KPSource=KP1-8609; kIRG_TSource=T4-4161",
+          "source": "Unicode Unihan",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Unihan Database",
+          "url": "https://www.unicode.org/reports/tr38/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unihan",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"
         }
       ]
     }
