@@ -1,152 +1,5 @@
 {
   "current": {
-    "date": "2026-12-18",
-    "category": "han",
-    "codePoint": "4A8F",
-    "character": "䪏",
-    "font": "Noto Sans CJK JP",
-    "svg": {
-      "path": "M158 452L342 452L342 362L158 362ZM857 559L857 184C829 255 780 362 735 449C741 486 744 523 746 559ZM679 839L679 666L679 627L480 627L480 -78L548 -78L548 159C563 150 582 135 592 125C653 195 690 273 713 352C750 273 784 190 803 135L857 160L857 9C857 -3 853 -7 842 -7C831 -7 794 -8 753 -6C762 -25 771 -56 774 -76C832 -76 870 -75 895 -63C920 -51 927 -29 927 8L927 627L749 627L749 666L749 839ZM548 181L548 559L676 559C668 433 641 297 548 181ZM337 618L231 618L243 703L337 703ZM194 840L186 762L82 762L82 703L179 703L167 618L47 618L47 557L446 557L446 618L402 618L402 762L250 762L258 836ZM41 248L41 189L100 189C95 139 88 85 81 46L250 46L250 -80L315 -80L315 46L432 46L432 106L315 106L315 189L443 189L443 248L315 248L315 309L409 309L409 505L94 505L94 309L250 309L250 248ZM250 189L250 106L153 106L165 189Z",
-      "viewBox": "-32.60000000000001 -913.6 1033.2 1067.2"
-    },
-    "info": {
-      "category": "han",
-      "unicodeName": "CJK UNIFIED IDEOGRAPH-4A8F",
-      "block": "CJK Unified Ideographs Extension A",
-      "script": "Han",
-      "age": "3.0",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": {
-        "definition": "weak; feeble; tender; delicate; soft, (dialect) to hang down the head and sleepy",
-        "japaneseOn": null,
-        "japaneseKun": null,
-        "strokes": {
-          "total": "13",
-          "alternateTotal": null,
-          "radicalStroke": "178.4",
-          "adobeJapan1": null
-        },
-        "variants": {
-          "kSimplifiedVariant": "U+293FC"
-        },
-        "numeric": {},
-        "irgSources": {
-          "kIRG_GSource": "G3-402F",
-          "kIRG_JSource": "JMJ-005493",
-          "kIRG_KPSource": "KP1-8609",
-          "kIRG_TSource": "T4-4161"
-        },
-        "dictionary": {},
-        "sourceFiles": [
-          "Unihan_Readings.txt",
-          "Unihan_DictionaryLikeData.txt",
-          "Unihan_Variants.txt",
-          "Unihan_IRGSources.txt"
-        ]
-      },
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "東アジアの文字体系において用いられるCJK統合漢字の一つです。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "弱い、繊細である、柔らかいといった状態や、方言で頭を垂れて眠がる様子を表します。",
-        "etymology": "",
-        "history": "",
-        "structure": "部首は韋部（第178部首）に属し、総画数は13画で余画は4画です。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "unihan:definition",
-          "text": "weak; feeble; tender; delicate; soft, (dialect) to hang down the head and sleepy",
-          "source": "Unicode Unihan",
-          "strength": "strong"
-        },
-        {
-          "kind": "unihan:totalStrokes",
-          "text": "13",
-          "source": "Unicode Unihan",
-          "strength": "supporting"
-        },
-        {
-          "kind": "unihan:radicalStroke",
-          "text": "178.4",
-          "source": "Unicode Unihan",
-          "strength": "supporting"
-        },
-        {
-          "kind": "unihan:simplifiedVariant",
-          "text": "U+293FC",
-          "source": "Unicode Unihan",
-          "strength": "supporting"
-        },
-        {
-          "kind": "unihan:irgSources",
-          "text": "kIRG_GSource=G3-402F; kIRG_JSource=JMJ-005493; kIRG_KPSource=KP1-8609; kIRG_TSource=T4-4161",
-          "source": "Unicode Unihan",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Unihan Database",
-          "url": "https://www.unicode.org/reports/tr38/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unihan",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-19",
     "category": "kana",
     "codePoint": "31FF",
@@ -246,6 +99,132 @@
         {
           "name": "Unicode NamesList",
           "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-20",
+    "category": "ancient",
+    "codePoint": "133A9",
+    "character": "𓎩",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M413 22Q495 22 553 56.5Q611 91 649 147.5Q687 204 707.5 275Q728 346 736 418L124 418Q125 378 135 332.5Q145 287 162 243Q179 199 203.5 159Q228 119 259.5 88.5Q291 58 329.5 40Q368 22 413 22ZM505 438Q500 467 479 482Q458 497 429 497Q401 497 382.5 480.5Q364 464 355 438ZM516 468Q526 478 542.5 494Q559 510 575.5 525Q592 540 606 551Q620 562 627 562Q641 562 647 558Q653 554 662 544Q664 541 664.5 534.5Q665 528 665 525Q665 519 657 508.5Q649 498 638 485.5Q627 473 613.5 460.5Q600 448 590 438L747 438Q759 438 760.5 405.5Q762 373 751 325Q740 277 714.5 220Q689 163 648 115Q607 67 548.5 34.5Q490 2 413 2Q349 2 298.5 34.5Q248 67 210.5 115Q173 163 148 220Q123 277 111 325Q99 373 99.5 405.5Q100 438 113 438L334 438Q344 471 367.5 494Q391 517 429 517Q458 517 481 504.5Q504 492 516 468ZM560 438Q567 445 580 457Q593 469 606.5 482.5Q620 496 631 508Q642 520 645 526L645 533L638 540L633 541Q630 542 627 542Q621 539 607 527Q593 515 577.5 500Q562 485 547 470Q532 455 524 447Q524 445 524.5 442.5Q525 440 525 438Z",
+      "viewBox": "46.583999999999996 -614.896 766.9920000000001 665.792"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH V037",
+      "block": "Egyptian Hieroglyphs",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "5.2",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプトの聖刻文字で用いられる記号。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "表記において音節の繰り返しを示すフォノ・リピーターとして機能する。",
+        "etymology": "",
+        "history": "",
+        "structure": "衣装の肩部分を留める結び目の形状を描いている。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "appearance",
+          "text": "A fastening knot of a dress on the shoulder.",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "function",
+          "text": "Phono-repeater",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "ꞽdr",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "phono-repeater : ꞽdr",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "V037",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "V-15-002",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
         }
       ]
     }
