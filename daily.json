@@ -1,131 +1,5 @@
 {
   "current": {
-    "date": "2026-12-20",
-    "category": "ancient",
-    "codePoint": "133A9",
-    "character": "𓎩",
-    "font": "UniHieroglyphica",
-    "svg": {
-      "path": "M413 22Q495 22 553 56.5Q611 91 649 147.5Q687 204 707.5 275Q728 346 736 418L124 418Q125 378 135 332.5Q145 287 162 243Q179 199 203.5 159Q228 119 259.5 88.5Q291 58 329.5 40Q368 22 413 22ZM505 438Q500 467 479 482Q458 497 429 497Q401 497 382.5 480.5Q364 464 355 438ZM516 468Q526 478 542.5 494Q559 510 575.5 525Q592 540 606 551Q620 562 627 562Q641 562 647 558Q653 554 662 544Q664 541 664.5 534.5Q665 528 665 525Q665 519 657 508.5Q649 498 638 485.5Q627 473 613.5 460.5Q600 448 590 438L747 438Q759 438 760.5 405.5Q762 373 751 325Q740 277 714.5 220Q689 163 648 115Q607 67 548.5 34.5Q490 2 413 2Q349 2 298.5 34.5Q248 67 210.5 115Q173 163 148 220Q123 277 111 325Q99 373 99.5 405.5Q100 438 113 438L334 438Q344 471 367.5 494Q391 517 429 517Q458 517 481 504.5Q504 492 516 468ZM560 438Q567 445 580 457Q593 469 606.5 482.5Q620 496 631 508Q642 520 645 526L645 533L638 540L633 541Q630 542 627 542Q621 539 607 527Q593 515 577.5 500Q562 485 547 470Q532 455 524 447Q524 445 524.5 442.5Q525 440 525 438Z",
-      "viewBox": "46.583999999999996 -614.896 766.9920000000001 665.792"
-    },
-    "info": {
-      "category": "ancient",
-      "unicodeName": "EGYPTIAN HIEROGLYPH V037",
-      "block": "Egyptian Hieroglyphs",
-      "script": "Egyptian_Hieroglyphs",
-      "age": "5.2",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "古代エジプトの聖刻文字で用いられる記号。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "表記において音節の繰り返しを示すフォノ・リピーターとして機能する。",
-        "etymology": "",
-        "history": "",
-        "structure": "衣装の肩部分を留める結び目の形状を描いている。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "appearance",
-          "text": "A fastening knot of a dress on the shoulder.",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "function",
-          "text": "Phono-repeater",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "functionValue",
-          "text": "ꞽdr",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:comment",
-          "text": "phono-repeater : ꞽdr",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "catalogIndex",
-          "text": "V037",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        },
-        {
-          "kind": "taxonomyIndex",
-          "text": "V-15-002",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
-          "url": "https://www.unicode.org/reports/tr57/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unikemet",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-21",
     "category": "music",
     "codePoint": "1D147",
@@ -240,6 +114,132 @@
         {
           "name": "SMuFL classes",
           "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-22",
+    "category": "ancient",
+    "codePoint": "14346",
+    "character": "𔍆",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M918 424Q928 424 928 414L928 174L1028 174L1028 530L120 530L120 174L220 174L220 414Q220 424 230 424ZM879 0Q879 -10 869 -10L278 -10L278 0L268 0L268 404L240 404L240 164Q240 154 230 154L110 154Q100 154 100 164L100 540Q100 550 110 550L1038 550Q1048 550 1048 540L1048 164Q1048 154 1038 154L918 154Q908 154 908 164L908 404L879 404ZM859 10L859 404L813 404L813 10ZM793 10L793 404L748 404L748 10ZM728 10L728 404L682 404L682 10ZM662 10L662 404L616 404L616 10ZM596 10L596 404L550 404L550 10ZM530 10L530 404L486 404L486 10ZM466 10L466 404L420 404L420 10ZM400 10L400 404L354 404L354 10ZM334 10L334 404L288 404L288 10Z",
+      "viewBox": "24.159999999999997 -625.84 1099.68 711.6800000000001"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH-14346",
+      "block": "Egyptian Hieroglyphs Extended-A",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "16.0",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプトのヒエログリフ拡張領域に収録されている文字の一つである。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "供物に関連する語彙において限定符（分類詞）として機能する。",
+        "etymology": "",
+        "history": "",
+        "structure": "四角く編まれた籠を模した形状と分析されている。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "appearance",
+          "text": "Square woven basket (see Jequier, BIFAO 7, 89-94)",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "function",
+          "text": "Classifier (offering)",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "dbḥ.t-ḥtp",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "classifier (offering) : dbḥ.t-ḥtp",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "V097",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "V-10-001",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
         }
       ]
     }
