@@ -1,124 +1,5 @@
 {
   "current": {
-    "date": "2026-12-21",
-    "category": "music",
-    "codePoint": "1D147",
-    "character": "𝅇",
-    "font": "Noto Music",
-    "svg": {
-      "path": "M50 284L349 284L349 -15L50 -15Z",
-      "viewBox": "26.08 -307.92 346.84000000000003 346.84000000000003"
-    },
-    "info": {
-      "category": "music",
-      "unicodeName": "MUSICAL SYMBOL SQUARE NOTEHEAD BLACK",
-      "block": "Musical Symbols",
-      "script": "Common",
-      "age": "3.1",
-      "generalCategory": "So",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": {
-        "matches": [
-          {
-            "glyphName": "noteheadSquareBlack",
-            "smuflCodepoint": "U+E0B9",
-            "unicodeCodepoint": "U+1D147",
-            "description": "Square notehead black",
-            "classes": [
-              "combiningStaffPositions",
-              "noteheads"
-            ]
-          }
-        ]
-      },
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "西洋音楽の楽譜上において音符の頭部を描画するための特殊な記号です。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "SMuFLの定義において四角い黒い音符の頭部として機能します。",
-        "etymology": "",
-        "history": "",
-        "structure": "",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "SMuFLの分類として音符の頭部および五線譜上の位置に関わる要素に属しています。",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "smufl:glyph",
-          "text": "noteheadSquareBlack: Square notehead black",
-          "source": "SMuFL",
-          "strength": "strong"
-        },
-        {
-          "kind": "smufl:classes",
-          "text": "combiningStaffPositions, noteheads",
-          "source": "SMuFL",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "W3C Community Group Standard Music Font Layout (SMuFL)",
-          "url": "https://www.w3.org/community/music-notation/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "SMuFL glyphnames",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/glyphnames.json"
-        },
-        {
-          "name": "SMuFL classes",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-22",
     "category": "ancient",
     "codePoint": "14346",
@@ -240,6 +121,130 @@
         {
           "name": "Unicode Unikemet",
           "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-23",
+    "category": "music",
+    "codePoint": "1D1BB",
+    "character": "𝆹𝅥",
+    "font": "Noto Music",
+    "svg": {
+      "path": "M50 133L193 276L193 1009L219 1009L219 276L359 135L203 -21ZM97 134L205 26L313 135L206 242Z",
+      "viewBox": "-32.400000000000006 -1091.4 473.8 1194.8"
+    },
+    "info": {
+      "category": "music",
+      "unicodeName": "MUSICAL SYMBOL MINIMA",
+      "block": "Musical Symbols",
+      "script": "Common",
+      "age": "3.1",
+      "generalCategory": "So",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": {
+        "matches": [
+          {
+            "glyphName": "mensuralBlackMinimaVoid",
+            "smuflCodepoint": "U+E958",
+            "unicodeCodepoint": "U+1D1BB",
+            "description": "Black mensural void minima",
+            "classes": [
+              "combiningStaffPositions"
+            ]
+          }
+        ]
+      },
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": "1D1B9 1D165",
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "西洋の定量記譜法における音符記号の一つです。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "SMuFLでは黒色定量記譜における白抜きのミニマ（Black mensural void minima）として定義されています。",
+        "etymology": "",
+        "history": "",
+        "structure": "文字分解情報において、U+1D1B9とU+1D165の要素に分解される構造を持ちます。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "namesList:decomposition",
+          "text": "1D1B9 1D165",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "smufl:glyph",
+          "text": "mensuralBlackMinimaVoid: Black mensural void minima",
+          "source": "SMuFL",
+          "strength": "strong"
+        },
+        {
+          "kind": "smufl:classes",
+          "text": "combiningStaffPositions",
+          "source": "SMuFL",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "W3C Community Group Standard Music Font Layout (SMuFL)",
+          "url": "https://www.w3.org/community/music-notation/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "SMuFL glyphnames",
+          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/glyphnames.json"
+        },
+        {
+          "name": "SMuFL classes",
+          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
         }
       ]
     }
