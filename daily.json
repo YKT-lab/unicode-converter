@@ -1,131 +1,5 @@
 {
   "current": {
-    "date": "2026-12-24",
-    "category": "ancient",
-    "codePoint": "13109",
-    "character": "𓄉",
-    "font": "UniHieroglyphica",
-    "svg": {
-      "path": "M298 702Q316 709 333.5 716Q351 723 362 740L334 736ZM278 572Q282 569 284 544Q286 519 286.5 481.5Q287 444 287 397.5Q287 351 287 304Q287 259 287 213.5Q287 168 286.5 128.5Q286 89 286 58Q286 27 286 10L314 10L314 592Q314 600 323 616.5Q332 633 332 646Q332 659 330 670Q328 681 322 690Q317 688 313 686.5Q309 685 304 683L297 700L295 699L281 713L299 730L298 732Q309 741 316 757.5Q323 774 328 792.5Q333 811 337.5 830Q342 849 348 863Q337 848 333 828Q329 808 324.5 788.5Q320 769 311.5 751.5Q303 734 284 725Q280 723 270.5 725.5Q261 728 256 728Q237 728 226 720.5Q215 713 207.5 702Q200 691 194 677Q188 663 180 651Q174 641 164.5 630Q155 619 146 608Q137 597 130 586Q123 575 120 564L125 556L138 552L138 553L127 559L133 569Q134 571 137 572.5Q140 574 142 574L154 574L154 558L165 561L170 547L173 547Q185 558 191 563.5Q197 569 202.5 572Q208 575 215 577Q222 579 237 582Q246 584 254.5 586Q263 588 268 589L276 600L292 588Q283 574 278 572ZM197 722Q177 740 172 761Q167 782 166.5 803Q166 824 163.5 843Q161 862 146 874L139 879Q126 890 130.5 900.5Q135 911 143 910Q165 907 177 898Q189 889 195 876Q201 863 203.5 846.5Q206 830 209 812.5Q212 795 218 778Q224 761 237 747Q242 747 246.5 747.5Q251 748 256 748Q262 748 267.5 747Q273 746 278 745Q295 755 300.5 777.5Q306 800 311.5 825Q317 850 329 872.5Q341 895 371 904Q378 906 384 902Q390 898 392.5 893Q395 888 394 882.5Q393 877 386 876Q376 874 370 862.5Q364 851 359.5 833.5Q355 816 350 795.5Q345 775 338 757Q348 758 358.5 760Q369 762 376.5 762Q384 762 388 759Q392 756 389 748Q381 727 368.5 716Q356 705 340 697Q348 685 350 671.5Q352 658 352 646Q352 632 345.5 618.5Q339 605 334 592L334 0Q334 -10 324 -10L276 -10Q266 -10 266 0Q266 13 266 43.5Q266 74 266.5 115.5Q267 157 267 206Q267 255 267 304Q267 355 267 401Q267 447 266.5 481.5Q266 516 265.5 536Q265 556 265 556L255 565Q252 565 249 564.5Q246 564 242 563Q228 559 221.5 557.5Q215 556 211 554Q206 551 201.5 546Q197 541 184 530Q181 528 168 525.5Q155 523 150 525L134 531L135 533Q132 533 127.5 534.5Q123 536 115 538Q110 540 104.5 549.5Q99 559 100 564Q102 578 109.5 590.5Q117 603 126.5 615Q136 627 145.5 638Q155 649 163 661Q174 678 180.5 694Q187 710 197 722ZM172 876Q182 864 183.5 845.5Q185 827 186 807.5Q187 788 191.5 769Q196 750 211 737L217 740Q202 758 196.5 778Q191 798 188 816.5Q185 835 182.5 851Q180 867 171 877ZM253 644Q252 642 249.5 640Q247 638 246 638L238 637Q236 633 234 631L217 641Q223 650 224 660Q225 666 231.5 667Q238 668 244.5 667Q251 666 257 664Q263 662 264 662L260 642Z",
-      "viewBox": "26.239197324414718 -983.6939130434782 441.65347348303874 1067.3008695652175"
-    },
-    "info": {
-      "category": "ancient",
-      "unicodeName": "EGYPTIAN HIEROGLYPH F011",
-      "block": "Egyptian Hieroglyphs",
-      "script": "Egyptian_Hieroglyphs",
-      "age": "5.2",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "ガーディナーの記号表で哺乳類の一部に分類されている、古代エジプトのヒエログリフ文字である。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "喉に関連する動作を示す語において、決定詞（分類詞）として用いられる。",
-        "etymology": "",
-        "history": "",
-        "structure": "角を持つ首の長い動物の頭部および首を象った形状をしている。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "appearance",
-          "text": "The head and neck of a long-necked horned animal.",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "function",
-          "text": "Classifier throat associated action",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "functionValue",
-          "text": "ꜥm",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:comment",
-          "text": "classifier throat associated action : ꜥm",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "catalogIndex",
-          "text": "F011",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        },
-        {
-          "kind": "taxonomyIndex",
-          "text": "F-05-003",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
-          "url": "https://www.unicode.org/reports/tr57/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unikemet",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-25",
     "category": "music",
     "codePoint": "1D12E",
@@ -241,6 +115,145 @@
         {
           "name": "SMuFL classes",
           "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-26",
+    "category": "punctuation",
+    "codePoint": "230B",
+    "character": "⌋",
+    "font": "Noto Sans Symbols",
+    "svg": {
+      "path": "M51 -80L51 -16L281 -16L281 794L353 794L353 -80Z",
+      "viewBox": "-18.92 -863.92 441.84000000000003 1013.84"
+    },
+    "info": {
+      "category": "punctuation",
+      "unicodeName": "RIGHT FLOOR",
+      "block": "Miscellaneous Technical",
+      "script": "Common",
+      "age": "1.1",
+      "generalCategory": "Pe",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": {
+        "isMath": true,
+        "bracket": {
+          "pairedCodePoint": "230A",
+          "type": "c"
+        },
+        "mirroredCodePoint": "230A"
+      },
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "ON",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": true,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "垂直線の底部が水平に折れ曲がった形状を持つ、閉じ括弧として分類される約物記号です。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "",
+        "etymology": "",
+        "history": "",
+        "structure": "",
+        "related": "対となる開き床記号（U+230A）と双方向テキストにおける鏡像・括弧対を形成するほか、閉じ鉤括弧（U+300D）や右下半括弧（U+2E25）と相互参照されています。",
+        "culture": "",
+        "unicodeInfo": "Unicodeの派生コア特性（DerivedCoreProperties）において、数学記号（Math）のプロパティが割り当てられています。",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "namesList:crossReference",
+          "text": "(right corner bracket - 300D)",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "namesList:crossReference",
+          "text": "(bottom right half bracket - 2E25)",
+          "source": "Unicode NamesList",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:property",
+          "text": "Math",
+          "source": "Unicode DerivedCoreProperties",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:bidiBracket",
+          "text": "paired U+230A (c)",
+          "source": "Unicode BidiBrackets",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:bidiMirror",
+          "text": "mirrored U+230A",
+          "source": "Unicode BidiMirroring",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode CLDR Japanese Emoji Annotations",
+          "url": "https://cldr.unicode.org/translation/characters/emoji-annotations"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode DerivedCoreProperties",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
+        },
+        {
+          "name": "Unicode BidiBrackets",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
+        },
+        {
+          "name": "Unicode BidiMirroring",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
+        },
+        {
+          "name": "Unicode UTR #25",
+          "url": "https://www.unicode.org/reports/tr25/"
         }
       ]
     }
