@@ -1,125 +1,5 @@
 {
   "current": {
-    "date": "2026-12-25",
-    "category": "music",
-    "codePoint": "1D12E",
-    "character": "𝄮",
-    "font": "Noto Music",
-    "svg": {
-      "path": "M91 -51L91 481L50 481L106 559L162 481L122 481L122 274L267 311L267 -221L234 -221L234 -14ZM120 180L120 53L236 82L236 209Z",
-      "viewBox": "-12.399999999999999 -621.4 341.8 904.8"
-    },
-    "info": {
-      "category": "music",
-      "unicodeName": "MUSICAL SYMBOL NATURAL UP",
-      "block": "Musical Symbols",
-      "script": "Common",
-      "age": "3.1",
-      "generalCategory": "So",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": {
-        "matches": [
-          {
-            "glyphName": "accidentalQuarterToneSharpNaturalArrowUp",
-            "smuflCodepoint": "U+E272",
-            "unicodeCodepoint": "U+1D12E",
-            "description": "Quarter-tone sharp",
-            "classes": [
-              "accidentals",
-              "accidentals24EDOArrows",
-              "combiningStaffPositions"
-            ]
-          }
-        ]
-      },
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "楽譜記譜法において微小音程の変化を表すために用いられる音楽記号です。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "標準的なピッチから1/4音の上昇（クォータートーン・シャープ）を指示する臨時記号としての意味を持ちます。",
-        "etymology": "",
-        "history": "",
-        "structure": "",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "SMuFL規格においては、24等分平均律向けの矢印付き臨時記号群や五線結合クラスに分類されています。",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "smufl:glyph",
-          "text": "accidentalQuarterToneSharpNaturalArrowUp: Quarter-tone sharp",
-          "source": "SMuFL",
-          "strength": "strong"
-        },
-        {
-          "kind": "smufl:classes",
-          "text": "accidentals, accidentals24EDOArrows, combiningStaffPositions",
-          "source": "SMuFL",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "W3C Community Group Standard Music Font Layout (SMuFL)",
-          "url": "https://www.w3.org/community/music-notation/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "SMuFL glyphnames",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/glyphnames.json"
-        },
-        {
-          "name": "SMuFL classes",
-          "url": "https://raw.githubusercontent.com/w3c-cg/smufl/gh-pages/metadata/classes.json"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-26",
     "category": "punctuation",
     "codePoint": "230B",
@@ -254,6 +134,132 @@
         {
           "name": "Unicode UTR #25",
           "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-27",
+    "category": "ancient",
+    "codePoint": "13E6F",
+    "character": "𓹯",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M1182 418Q1186 418 1189 415L1258 348L1258 480L1149 480Q1151 464 1153.5 449Q1156 434 1158 418ZM1020 418Q1022 434 1024.5 449Q1027 464 1029 480L749 480Q751 464 753.5 449Q756 434 758 418ZM620 418Q622 434 624.5 449Q627 464 629 480L349 480Q351 464 353.5 449Q356 434 358 418ZM200 398L117 317Q111 311 105.5 313.5Q100 316 100 324L100 490L110 490L110 500L233 500Q240 543 246 585Q252 627 257 670Q234 671 222 681Q210 691 203.5 705Q197 719 193.5 736Q190 753 184 769.5Q178 786 167.5 800Q157 814 136 822Q133 823 126.5 825.5Q120 828 113.5 831Q107 834 103 838.5Q99 843 100 848Q101 850 102.5 859Q104 868 108 870Q143 893 185.5 901.5Q228 910 268 910L304 910Q312 910 338.5 907.5Q365 905 394.5 899.5Q424 894 448.5 885Q473 876 476 864Q480 849 470 840Q460 831 445.5 822.5Q431 814 416 803Q401 792 394 771Q391 763 387 748Q383 733 377 718Q371 703 363.5 691.5Q356 680 348 678L319 672Q326 629 332.5 586Q339 543 346 500L633 500Q640 543 646 585Q652 627 657 670Q634 671 622 681Q610 691 603.5 705Q597 719 593.5 736Q590 753 584 769.5Q578 786 567.5 800Q557 814 536 822Q533 823 526.5 825.5Q520 828 513.5 831Q507 834 503 838.5Q499 843 500 848Q501 850 502.5 859Q504 868 508 870Q543 893 585.5 901.5Q628 910 668 910L704 910Q712 910 738.5 907.5Q765 905 794.5 899.5Q824 894 848.5 885Q873 876 876 864Q880 848 870 839Q860 830 845 821.5Q830 813 814.5 802Q799 791 793 770Q788 755 785 744.5Q782 734 778.5 724.5Q775 715 769.5 705Q764 695 754 682Q749 674 738.5 674Q728 674 719 672Q726 629 732.5 586Q739 543 746 500L1033 500Q1040 543 1046 585Q1052 627 1057 670Q1034 671 1022 681Q1010 691 1003.5 705Q997 719 993.5 736Q990 753 984 769.5Q978 786 967.5 800Q957 814 936 822Q933 823 926.5 825.5Q920 828 913.5 831Q907 834 903 838.5Q899 843 900 848Q901 850 902.5 859Q904 868 908 870Q943 893 985.5 901.5Q1028 910 1068 910L1104 910Q1112 910 1138.5 907.5Q1165 905 1194.5 899.5Q1224 894 1248.5 885Q1273 876 1276 864Q1280 849 1270 840Q1260 831 1245.5 822.5Q1231 814 1216 803Q1201 792 1194 771Q1191 763 1187 748Q1183 733 1177 718Q1171 703 1163.5 691.5Q1156 680 1148 678L1119 672Q1126 629 1132.5 586Q1139 543 1146 500L1268 500Q1278 500 1278 490L1278 324Q1278 316 1272.5 313.5Q1267 311 1261 317L1178 398L1160 398Q1165 353 1168.5 308Q1172 263 1172 218Q1172 207 1171 185.5Q1170 164 1166.5 138Q1163 112 1157 85Q1151 58 1141 36Q1131 14 1116.5 1Q1102 -12 1083 -10L1085 10Q1099 8 1109.5 21Q1120 34 1127.5 55Q1135 76 1139.5 101.5Q1144 127 1147 150.5Q1150 174 1151 192.5Q1152 211 1152 218Q1152 276 1146.5 334Q1141 392 1133 449.5Q1125 507 1115.5 564.5Q1106 622 1098 679Q1097 684 1101.5 687Q1106 690 1112.5 692Q1119 694 1126.5 695Q1134 696 1140 697Q1154 716 1160 730.5Q1166 745 1169.5 756.5Q1173 768 1176 778.5Q1179 789 1187 800.5Q1195 812 1210.5 825.5Q1226 839 1255 857Q1241 865 1221.5 871.5Q1202 878 1181 882Q1160 886 1140 888Q1120 890 1104 890L1068 890Q1030 890 992 883Q954 876 923 856L921 850Q930 844 938 841.5Q946 839 953.5 836Q961 833 968.5 827.5Q976 822 986 810Q998 795 1003 774Q1008 753 1014 734Q1020 715 1031.5 702Q1043 689 1068 690Q1073 690 1076 687Q1079 684 1078 679Q1073 623 1064 567.5Q1055 512 1046 456.5Q1037 401 1030.5 345.5Q1024 290 1024 234Q1024 224 1025 204Q1026 184 1028.5 160.5Q1031 137 1035 112Q1039 87 1045.5 65.5Q1052 44 1061 29.5Q1070 15 1082 12L1078 -8Q1062 -4 1050 12Q1038 28 1030 50.5Q1022 73 1017 99.5Q1012 126 1009 151.5Q1006 177 1005 199Q1004 221 1004 234Q1004 276 1007.5 316.5Q1011 357 1017 398L760 398Q765 353 768.5 308Q772 263 772 218Q772 207 771 185.5Q770 164 766.5 138Q763 112 757 85Q751 58 741 36Q731 14 716.5 1Q702 -12 683 -10L685 10Q699 8 709.5 21Q720 34 727.5 55Q735 76 739.5 101.5Q744 127 747 150.5Q750 174 751 192.5Q752 211 752 218Q752 276 746.5 334Q741 392 733 449.5Q725 507 715.5 564.5Q706 622 698 679Q697 684 701.5 687Q706 690 712.5 692Q719 694 726.5 695Q734 696 740 697Q761 726 765 744.5Q769 763 774 778.5Q779 794 795 812Q811 830 855 857Q841 865 821.5 871.5Q802 878 781 882Q760 886 740 888Q720 890 704 890L668 890Q630 890 592 883Q554 876 523 856L521 850Q530 844 538 841.5Q546 839 553.5 836Q561 833 568.5 827.5Q576 822 586 810Q598 795 603 774Q608 753 614 734Q620 715 631.5 702Q643 689 668 690Q673 690 676 687Q679 684 678 679Q673 623 664 567.5Q655 512 646 456.5Q637 401 630.5 345.5Q624 290 624 234Q624 224 625 204Q626 184 628.5 160.5Q631 137 635 112Q639 87 645.5 65.5Q652 44 661 29.5Q670 15 682 12L678 -8Q662 -4 650 12Q638 28 630 50.5Q622 73 617 99.5Q612 126 609 151.5Q606 177 605 199Q604 221 604 234Q604 276 607.5 316.5Q611 357 617 398L360 398Q365 353 368.5 308Q372 263 372 218Q372 207 371 185.5Q370 164 366.5 138Q363 112 357 85Q351 58 341 36Q331 14 316.5 1Q302 -12 283 -10L285 10Q299 8 309.5 21Q320 34 327.5 55Q335 76 339.5 101.5Q344 127 347 150.5Q350 174 351 192.5Q352 211 352 218Q352 276 346.5 334Q341 392 333 449.5Q325 507 315.5 564.5Q306 622 298 679Q297 684 301.5 687Q306 690 312.5 692Q319 694 326.5 695Q334 696 340 697Q354 716 360 730.5Q366 745 369.5 756.5Q373 768 376 778.5Q379 789 387 800.5Q395 812 410.5 825.5Q426 839 455 857Q441 865 421.5 871.5Q402 878 381 882Q360 886 340 888Q320 890 304 890L268 890Q230 890 192 883Q154 876 123 856L121 850Q130 844 138 841.5Q146 839 153.5 836Q161 833 168.5 827.5Q176 822 186 810Q198 795 203 774Q208 753 214 734Q220 715 231.5 702Q243 689 268 690Q273 690 276 687Q279 684 278 679Q273 623 264 567.5Q255 512 246 456.5Q237 401 230.5 345.5Q224 290 224 234Q224 224 225 204Q226 184 228.5 160.5Q231 137 235 112Q239 87 245.5 65.5Q252 44 261 29.5Q270 15 282 12L278 -8Q262 -4 250 12Q238 28 230 50.5Q222 73 217 99.5Q212 126 209 151.5Q206 177 205 199Q204 221 204 234Q204 276 207.5 316.5Q211 357 217 398ZM120 348L189 415Q192 418 196 418L220 418Q222 434 224.5 449Q227 464 229 480L120 480Z",
+      "viewBox": "5.544000000000011 -1004.256 1366.712 1108.7786666666666"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH-13E6F",
+      "block": "Egyptian Hieroglyphs Extended-A",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "16.0",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプトの文字体系において、複合的な意匠によって構成された象形文字の一つである。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "「輝く」「明るい」「眩ます」といった概念を表す表語文字として機能する。",
+        "etymology": "",
+        "history": "",
+        "structure": "天を表す記号（N001）の上に、3本のパピルスの茎（M013）を模した胸飾りが配置された形状をしている。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "appearance",
+          "text": "A pectoral in the form of three papyrus stems (M013), written over the sky (N001).",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "function",
+          "text": "Logogram (to gleam, to be bright, to dazzle)",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "ṯḥn",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "logogram (to gleam, to be bright, to dazzle) : ṯḥn",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "M125",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "M-12-026",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
         }
       ]
     }
