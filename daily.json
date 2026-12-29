@@ -1,131 +1,5 @@
 {
   "current": {
-    "date": "2026-12-29",
-    "category": "ancient",
-    "codePoint": "13849",
-    "character": "𓡉",
-    "font": "UniHieroglyphica",
-    "svg": {
-      "path": "M636 10L581 41Q579 43 577.5 46Q576 49 576 51Q577 65 578.5 77.5Q580 90 580 104L580 284Q580 303 578.5 335Q577 367 573.5 400Q570 433 563 461Q556 489 546 501Q542 505 534.5 508Q527 511 518 512Q509 513 500.5 513.5Q492 514 486 514Q461 514 446.5 491.5Q432 469 424 433.5Q416 398 413.5 355Q411 312 411.5 271.5Q412 231 413 198Q414 165 414 150Q414 142 408.5 139.5Q403 137 397 143Q376 162 354.5 185Q333 208 311 229.5Q289 251 265.5 270.5Q242 290 216 304L189 300L177 289L176 277Q175 275 175 272.5Q175 270 174 268L244 49Q246 41 238 37L180 10ZM205 327L198 331Q193 335 184 336Q175 337 169 338L156 340L169 310Q173 314 177 317Q181 320 183 320Q189 321 195.5 322.5Q202 324 208 325ZM278 608Q284 613 290 618Q296 623 302 628L314 612Q309 609 300.5 601Q292 593 282 585L282 584Q296 587 310 594.5Q324 602 338.5 610Q353 618 367 624Q381 630 396 630L428 630Q431 630 434 629L441 627L453 624Q460 622 460 614L460 608Q460 604 457 601Q439 583 423.5 565.5Q408 548 397 528.5Q386 509 380.5 487Q375 465 376 438L404 436Q414 478 433 506Q452 534 486 534Q494 534 505 533.5Q516 533 526.5 531Q537 529 546.5 525.5Q556 522 562 515Q571 504 577.5 482Q584 460 589 434L614 434Q613 471 610 519.5Q607 568 593 611Q579 654 550 684Q521 714 468 714Q412 714 359 686Q306 658 269 614ZM260 602Q258 598 255 594.5Q252 591 249 587Q254 589 258 592Q262 595 267 598ZM490 884L467 888L449 733L455 734ZM551 894Q553 900 563.5 899.5Q574 899 584.5 895Q595 891 602.5 884.5Q610 878 607 871L529 722Q567 706 587.5 671Q608 636 618 593Q628 550 630.5 505Q633 460 634 424Q634 414 624 414L592 414Q597 376 598.5 339.5Q600 303 600 284L600 104Q600 92 599 80Q598 68 597 56L679 9Q687 4 685.5 -3Q684 -10 674 -10L138 -10L138 -9L130 9L222 51Q215 73 202 100.5Q189 128 177.5 158Q166 188 158.5 219.5Q151 251 156 280L157 286Q149 305 142 319.5Q135 334 132 344Q129 354 131 358.5Q133 363 142 362Q147 361 152.5 360.5Q158 360 164 359L164 562Q150 563 143.5 563Q137 563 133 564Q129 565 124.5 568Q120 571 110 578L108 580Q107 580 107 582Q107 583 106 583L103 595L101 602Q100 605 100 608Q100 643 116.5 653Q133 663 164 662Q167 662 172 659Q177 656 181.5 651.5Q186 647 189.5 642.5Q193 638 194 635Q200 625 202 606L223 593L213 575Q211 576 206.5 578.5Q202 581 196.5 584.5Q191 588 186.5 592Q182 596 182 599Q181 608 180.5 614Q180 620 177.5 624.5Q175 629 171 632.5Q167 636 160 642Q138 643 129 637Q120 631 120 608Q120 608 121 607L122 600L125 592L137 584Q144 584 152 584Q160 584 167 583Q174 582 179 580Q184 578 184 572L184 356Q199 354 209 348L216 344Q223 339 226 337.5Q229 336 233 330L237 322L243 312Q287 285 322.5 246.5Q358 208 394 173Q394 188 393 215.5Q392 243 391.5 276.5Q391 310 392.5 346.5Q394 383 400 416Q386 416 377.5 416Q369 416 364.5 418Q360 420 358 425.5Q356 431 355 443Q354 470 360.5 492.5Q367 515 378 535Q389 555 404 573Q419 591 436 608L429 609Q429 610 428 610L396 610Q387 610 369 601.5Q351 593 332.5 583.5Q314 574 297.5 567.5Q281 561 274 566Q270 568 264 572Q251 565 246 567Q244 568 239.5 569Q235 570 231 572.5Q227 575 224.5 578.5Q222 582 225 587Q240 614 262 637.5Q284 661 310.5 680Q337 699 367 712Q397 725 428 731L448 901Q449 908 459.5 910Q470 912 482 909.5Q494 907 503.5 902Q513 897 512 890L476 734Q478 734 481 733.5Q484 733 486 733ZM584 871L566 877L506 730L509 729ZM390 668L384 660Q384 659 381.5 657.5Q379 656 378 656L370 654L369 659Q367 658 365 656.5Q363 655 359 653L349 671L356 675L361 684Q365 692 375.5 689.5Q386 687 390 686L387 670Z",
-      "viewBox": "26.328888888888898 -984.56 733.0790643274853 1068.231111111111"
-    },
-    "info": {
-      "category": "ancient",
-      "unicodeName": "EGYPTIAN HIEROGLYPH-13849",
-      "block": "Egyptian Hieroglyphs Extended-A",
-      "script": "Egyptian_Hieroglyphs",
-      "age": "16.0",
-      "generalCategory": "Lo",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": null,
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "L",
-        "decomposition": null,
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": false,
-        "unicode1Name": null,
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "エジプト・ヒエログリフの拡張領域に収録されている古代エジプトの文字です。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "「セトに属する者」を表す表語文字として用いられます。",
-        "etymology": "",
-        "history": "",
-        "structure": "膝を立てて座り体全体を覆ったセト獣の頭部を持つ神が、先端を内側に向けた王笏を垂直に抱える姿を描いています。",
-        "related": "",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "appearance",
-          "text": "God, seated, knees up, with covered legs and arms, with the head of a Seth animal, holding a crook (S38), vertically, with the opening inwards.",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "function",
-          "text": "Logogram (one who belongs to Seth)",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "functionValue",
-          "text": "stẖ.y",
-          "source": "Unicode Unikemet",
-          "strength": "strong"
-        },
-        {
-          "kind": "namesList:comment",
-          "text": "logogram (one who belongs to Seth) : stẖ.y",
-          "source": "Unicode NamesList",
-          "strength": "strong"
-        },
-        {
-          "kind": "catalogIndex",
-          "text": "C007A",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        },
-        {
-          "kind": "taxonomyIndex",
-          "text": "C-26-002",
-          "source": "Unicode Unikemet",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
-          "url": "https://www.unicode.org/reports/tr57/"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode Unikemet",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-30",
     "category": "punctuation",
     "codePoint": "2329",
@@ -226,6 +100,124 @@
         {
           "name": "Unicode CLDR Japanese Emoji Annotations",
           "url": "https://cldr.unicode.org/translation/characters/emoji-annotations"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode DerivedCoreProperties",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
+        },
+        {
+          "name": "Unicode BidiBrackets",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
+        },
+        {
+          "name": "Unicode BidiMirroring",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
+        },
+        {
+          "name": "Unicode UTR #25",
+          "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2026-12-31",
+    "category": "math",
+    "codePoint": "29AE",
+    "character": "⦮",
+    "font": "Noto Sans Math",
+    "svg": {
+      "path": "M176 0L176 117Q168 116 159.5 116Q151 116 143 116Q93 116 51 125L71 196Q88 192 107 190.5Q126 189 146 189Q154 189 161.5 189Q169 189 176 190L176 550L226 550L472 333Q504 365 533 417L597 381Q567 327 527 284L670 159L666 249L717 307L738 54L482 38L533 97L623 106L475 235Q377 152 247 126L247 0ZM247 200Q344 223 420 284L247 435Z",
+      "viewBox": "-3.960000000000001 -604.96 796.92 659.92"
+    },
+    "info": {
+      "category": "math",
+      "unicodeName": "MEASURED ANGLE WITH OPEN ARM ENDING IN ARROW POINTING RIGHT AND DOWN",
+      "block": "Miscellaneous Mathematical Symbols-B",
+      "script": "Common",
+      "age": "3.2",
+      "generalCategory": "Sm",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": {
+        "isMath": true,
+        "bracket": null,
+        "mirroredCodePoint": "29AF"
+      },
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "ON",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": true,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "開いた片方の腕の先端が右下向きの矢印になっている測定角の記号です。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "",
+        "etymology": "",
+        "history": "",
+        "structure": "",
+        "related": "双方向テキスト処理において、U+29AFと互いに鏡像関係（BidiMirroring）をなす文字として設定されています。",
+        "culture": "",
+        "unicodeInfo": "UnicodeのDerivedCorePropertiesにおいて、数学用記号であることを示すMathプロパティが付与されています。",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "math:property",
+          "text": "Math",
+          "source": "Unicode DerivedCoreProperties",
+          "strength": "supporting"
+        },
+        {
+          "kind": "math:bidiMirror",
+          "text": "mirrored U+29AF",
+          "source": "Unicode BidiMirroring",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode NamesList and Mathematical Characters",
+          "url": "https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/"
         },
         {
           "name": "Unicode DerivedName",
