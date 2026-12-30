@@ -1,150 +1,5 @@
 {
   "current": {
-    "date": "2026-12-30",
-    "category": "punctuation",
-    "codePoint": "2329",
-    "character": "〈",
-    "font": "Noto Sans JP",
-    "svg": {
-      "path": "M948 -57L885 -86L588 380L885 846L948 817L668 380Z",
-      "viewBox": "513.44 -920.56 509.12 1081.12"
-    },
-    "info": {
-      "category": "punctuation",
-      "unicodeName": "LEFT-POINTING ANGLE BRACKET",
-      "block": "Miscellaneous Technical",
-      "script": "Common",
-      "age": "1.1",
-      "generalCategory": "Ps",
-      "aliases": [],
-      "scriptExtensions": [],
-      "standardizedVariants": [],
-      "music": null,
-      "emoji": null,
-      "historical": null,
-      "math": {
-        "isMath": false,
-        "bracket": {
-          "pairedCodePoint": "232A",
-          "type": "o"
-        },
-        "mirroredCodePoint": "232A"
-      },
-      "han": null,
-      "unicodeData": {
-        "combiningClass": "0",
-        "bidiClass": "ON",
-        "decomposition": "3008",
-        "decimalValue": null,
-        "digitValue": null,
-        "numericValue": null,
-        "bidiMirrored": true,
-        "unicode1Name": "BRA",
-        "simpleUppercase": null,
-        "simpleLowercase": null,
-        "simpleTitlecase": null
-      },
-      "summary": "角形にくの字に折れ曲がった構造を持つ開き括弧記号です。",
-      "descriptionSchema": 4,
-      "sections": {
-        "usage": "",
-        "examples": "",
-        "meaning": "",
-        "etymology": "",
-        "history": "",
-        "structure": "文字の構造規格において、CJK記号の左山括弧（U+3008）へ互換分解される仕様を持っています。",
-        "related": "小なり記号（U+003C）や数学用左山括弧（U+27E8）などの類似記号と参照関係があり、U+232Aを対の閉じ括弧として鏡像処理が適用されます。",
-        "culture": "",
-        "unicodeInfo": "",
-        "trivia": ""
-      },
-      "facts": [
-        {
-          "kind": "namesList:crossReference",
-          "text": "(less-than sign - 003C)",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "namesList:crossReference",
-          "text": "(single left-pointing angle quotation mark - 2039)",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "namesList:crossReference",
-          "text": "(mathematical left angle bracket - 27E8)",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "namesList:decomposition",
-          "text": "3008 left angle bracket",
-          "source": "Unicode NamesList",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:bidiBracket",
-          "text": "paired U+232A (o)",
-          "source": "Unicode BidiBrackets",
-          "strength": "supporting"
-        },
-        {
-          "kind": "math:bidiMirror",
-          "text": "mirrored U+232A",
-          "source": "Unicode BidiMirroring",
-          "strength": "supporting"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Unicode CLDR Japanese Emoji Annotations",
-          "url": "https://cldr.unicode.org/translation/characters/emoji-annotations"
-        },
-        {
-          "name": "Unicode DerivedName",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
-        },
-        {
-          "name": "Unicode UnicodeData",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
-        },
-        {
-          "name": "Unicode NameAliases",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
-        },
-        {
-          "name": "Unicode ScriptExtensions",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
-        },
-        {
-          "name": "Unicode StandardizedVariants",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
-        },
-        {
-          "name": "Unicode NamesList",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
-        },
-        {
-          "name": "Unicode DerivedCoreProperties",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/DerivedCoreProperties.txt"
-        },
-        {
-          "name": "Unicode BidiBrackets",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiBrackets.txt"
-        },
-        {
-          "name": "Unicode BidiMirroring",
-          "url": "https://www.unicode.org/Public/UCD/latest/ucd/BidiMirroring.txt"
-        },
-        {
-          "name": "Unicode UTR #25",
-          "url": "https://www.unicode.org/reports/tr25/"
-        }
-      ]
-    }
-  },
-  "next": {
     "date": "2026-12-31",
     "category": "math",
     "codePoint": "29AE",
@@ -258,6 +113,132 @@
         {
           "name": "Unicode UTR #25",
           "url": "https://www.unicode.org/reports/tr25/"
+        }
+      ]
+    }
+  },
+  "next": {
+    "date": "2027-01-01",
+    "category": "ancient",
+    "codePoint": "14113",
+    "character": "𔄓",
+    "font": "UniHieroglyphica",
+    "svg": {
+      "path": "M129 434Q156 421 165 399.5Q174 378 174 350Q174 263 159 178Q144 93 123 10L315 10Q296 95 281 180.5Q266 266 266 354Q266 376 275 399.5Q284 423 308 434ZM273 454Q275 465 280.5 478.5Q286 492 296 499Q300 501 303 502.5Q306 504 310 506L129 506Q161 489 165 454ZM271 526Q275 545 288 564L290 566Q292 570 297.5 573Q303 576 308 578L128 578Q149 571 155.5 557Q162 543 166 526ZM272 598Q274 609 277 620.5Q280 632 288 642Q289 642 290 643Q292 645 293 645L306 650L135 650Q150 644 157.5 629Q165 614 167 598ZM308 830Q305 833 301 841L299 845Q295 854 286 862.5Q277 871 266 877Q255 883 243.5 886.5Q232 890 222 890Q205 890 187.5 883Q170 876 156 864.5Q142 853 133 838Q124 823 124 806L124 778Q124 767 132.5 754Q141 741 153 729.5Q165 718 179 710Q193 702 204 702L228 702Q242 702 257.5 710Q273 718 285.5 730Q298 742 306 757Q314 772 314 786Q314 797 312 808Q310 819 308 830ZM204 682L194 682L194 670L244 670L244 682L228 682ZM328 835Q329 823 331.5 811Q334 799 334 786Q334 757 313 730.5Q292 704 264 691L264 670L320 670Q330 670 330 660L330 644L320 644L323 635L302 628Q295 616 292 598L320 598Q330 598 330 588L330 574L319 574L324 563L306 554L304 552Q295 539 291 526L320 526Q330 526 330 516L330 500L320 500L325 491Q320 489 316 486.5Q312 484 307 481Q302 479 298.5 471Q295 463 293 454L320 454Q330 454 330 444L330 428Q330 422 323 418.5Q316 415 308 409Q300 403 293 390.5Q286 378 286 354Q286 265 301.5 177.5Q317 90 337 2Q340 -10 328 -10L110 -10Q96 -10 100 3Q123 88 138.5 175Q154 262 154 350Q154 378 147 391Q140 404 131 410Q122 416 115 418.5Q108 421 108 428L108 444Q108 454 118 454L145 454Q143 467 137 473.5Q131 480 124.5 484.5Q118 489 113 492Q108 495 108 500L108 516Q108 526 118 526L145 526Q143 539 138 548Q133 557 116 560Q108 562 108 570L108 588Q108 598 118 598L147 598Q145 610 139 622Q133 634 119 632Q114 631 111 634Q108 637 108 642L108 660Q108 670 118 670L174 670L174 691Q161 697 148.5 707.5Q136 718 126 730Q116 742 110 754.5Q104 767 104 778L104 806Q104 828 115 847.5Q126 867 143 880.5Q160 894 181 902Q202 910 222 910Q235 910 249 905.5Q263 901 276.5 893.5Q290 886 300.5 876Q311 866 317 854L319 849Q321 846 323 842L313 833ZM207 772Q203 774 196.5 779.5Q190 785 190 790L190 804Q190 809 197.5 816.5Q205 824 210 824L226 824Q227 824 230 822.5Q233 821 234 819Q242 807 244 792Q243 790 243 789Q242 788 242 787L242 786Q239 782 231.5 776Q224 770 216 770Q211 770 207 772ZM213 792Q214 791 214.5 791Q215 791 216 790L218 792Q219 793 223 795Q223 797 222 799.5Q221 802 220 804L214 804L210 800L210 795Z",
+      "viewBox": "25.511111111111106 -983.6 385.68888888888904 1067.2"
+    },
+    "info": {
+      "category": "ancient",
+      "unicodeName": "EGYPTIAN HIEROGLYPH-14113",
+      "block": "Egyptian Hieroglyphs Extended-A",
+      "script": "Egyptian_Hieroglyphs",
+      "age": "16.0",
+      "generalCategory": "Lo",
+      "aliases": [],
+      "scriptExtensions": [],
+      "standardizedVariants": [],
+      "music": null,
+      "emoji": null,
+      "historical": null,
+      "math": null,
+      "han": null,
+      "unicodeData": {
+        "combiningClass": "0",
+        "bidiClass": "L",
+        "decomposition": null,
+        "decimalValue": null,
+        "digitValue": null,
+        "numericValue": null,
+        "bidiMirrored": false,
+        "unicode1Name": null,
+        "simpleUppercase": null,
+        "simpleLowercase": null,
+        "simpleTitlecase": null
+      },
+      "summary": "古代エジプト文字の拡張領域に収録されたヒエログリフ記号の一つです。",
+      "descriptionSchema": 4,
+      "sections": {
+        "usage": "",
+        "examples": "",
+        "meaning": "特定の語を直接表すのではなく、音素を表す表音文字として機能します。",
+        "etymology": "",
+        "history": "",
+        "structure": "束ねた植物の茎を模した柱の頂部に、太陽の円盤記号（N5）を重ねた複合的な造形となっています。",
+        "related": "",
+        "culture": "",
+        "unicodeInfo": "",
+        "trivia": ""
+      },
+      "facts": [
+        {
+          "kind": "appearance",
+          "text": "A column imitating a bundle of stalks tied together with a sun disk (N5) on top of it.",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "function",
+          "text": "Phonemogram",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "functionValue",
+          "text": "psḏ",
+          "source": "Unicode Unikemet",
+          "strength": "strong"
+        },
+        {
+          "kind": "namesList:comment",
+          "text": "phonemogram : psḏ",
+          "source": "Unicode NamesList",
+          "strength": "strong"
+        },
+        {
+          "kind": "catalogIndex",
+          "text": "R122",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        },
+        {
+          "kind": "taxonomyIndex",
+          "text": "R-08-004",
+          "source": "Unicode Unikemet",
+          "strength": "supporting"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Unicode Egyptian Hieroglyph Database (Unikemet)",
+          "url": "https://www.unicode.org/reports/tr57/"
+        },
+        {
+          "name": "Unicode DerivedName",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/extracted/DerivedName.txt"
+        },
+        {
+          "name": "Unicode UnicodeData",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt"
+        },
+        {
+          "name": "Unicode NameAliases",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt"
+        },
+        {
+          "name": "Unicode ScriptExtensions",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt"
+        },
+        {
+          "name": "Unicode StandardizedVariants",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/StandardizedVariants.txt"
+        },
+        {
+          "name": "Unicode NamesList",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/NamesList.txt"
+        },
+        {
+          "name": "Unicode Unikemet",
+          "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unikemet.txt"
         }
       ]
     }
